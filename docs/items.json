@@ -6,9 +6,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-11-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "fabricación de memoria DRAM, mercado industrial"
  },
  {
   "titulo": "Tras arrasar en matemáticas y ciberseguridad, la IA tiene nuevo objetivo: liberar las funciones capadas de tu cámara de fotos",
@@ -19,7 +20,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-11-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "clickbait sobre funciones de cámara"
  },
  {
   "titulo": "Los chips Blackwell de Nvidia no deberían estar en China, pero han aparecido en un centro de datos de Shanghái vinculado a Alice Huang",
@@ -30,7 +32,8 @@
   "idioma": "es",
   "cat": "negocio",
   "dia": "2026-11-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "polémica de exportación de chips, sin efecto aquí"
  },
  {
   "titulo": "datasette-charts 0.4a0",
@@ -39,9 +42,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-11-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "versión alfa menor de plugin"
  },
  {
   "titulo": "datasette-mcp 0.4",
@@ -50,9 +54,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "claude",
+  "cat": "agentes",
   "dia": "2026-11-28",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "servidor MCP para exponer datos de Datasette"
  },
  {
   "titulo": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
@@ -61,9 +66,10 @@
   "fuente": "Import AI (Jack Clark)",
   "fuente_id": "import-ai-jack-clark",
   "idioma": "en",
-  "cat": "modelos",
+  "cat": "otros",
   "dia": "2026-11-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "boletín general sin foco claro"
  },
  {
   "titulo": "[AINews] Inside the exploding Coding Data Market",
@@ -72,9 +78,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "desarrollo",
+  "cat": "negocio",
   "dia": "2026-11-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "mercado de datos de entrenamiento, no operativo"
  },
  {
   "titulo": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
@@ -83,9 +90,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-11-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "mismo tema que el anterior, repetido"
  },
  {
   "titulo": "Hacer videos con IA ya no es caro",
@@ -96,7 +104,8 @@
   "idioma": "es",
   "cat": "multimedia",
   "dia": "2026-11-28",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "vídeo con IA, útil para AI Series, sin datos"
  },
  {
   "titulo": "Probando Gemini 4 Neon para controlar mi servidor",
@@ -105,9 +114,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "modelos",
+  "cat": "agentes",
   "dia": "2026-11-28",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "prueba práctica de control de servidor con IA"
  },
  {
   "titulo": "Los dominios no son lo que parecen. Los .ai no tienen NADA que ver con Inteligencia Artificial. ¿Lo",
@@ -118,7 +128,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-11-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "curiosidad sobre dominios, sin utilidad práctica"
  },
  {
   "titulo": "La IA abierta está volviendo: GLM 5.4 e Inkling 2 Mini en local",
@@ -127,9 +138,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "local",
   "dia": "2026-11-28",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "modelos abiertos nuevos para ejecutar en local"
  },
  {
   "titulo": "IA al día · El Black Friday de la IA",
@@ -140,7 +152,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-11-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "ofertas de Black Friday, consumo"
  },
  {
   "titulo": "Taiwán sufre la mayor fuga de capital extranjero de su historia y la IA es la gran sospechosa",
