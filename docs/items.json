@@ -1,5 +1,71 @@
 [
  {
+  "titulo": "El INE ya permite conectar agentes de IA con su MCP oficial. Acabo de probarlo y me ha creado una gráfica del paro en minutos",
+  "url": "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos",
+  "fecha": "2026-11-29T13:00:27+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-11-29",
+  "interes": "?"
+ },
+ {
+  "titulo": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "fecha": "2026-11-28T17:45:40+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "multimedia",
+  "dia": "2026-11-29",
+  "interes": "?"
+ },
+ {
+  "titulo": "datasette-charts-pie 0.1a0",
+  "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+  "fecha": "2026-11-28T06:28:23+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-11-29",
+  "interes": "?"
+ },
+ {
+  "titulo": "¡GTA VI para PC es una realidad! 🤯 Pero no es oficial de Rockstar... Varios programadores han cons",
+  "url": "https://www.youtube.com/shorts/7NYOSrBkd7U",
+  "fecha": "2026-11-28T14:34:06+00:00",
+  "fuente": "midudev",
+  "fuente_id": "midudev",
+  "idioma": "es",
+  "cat": "desarrollo",
+  "dia": "2026-11-29",
+  "interes": "?"
+ },
+ {
+  "titulo": "Resumen IA de la mañana – 28 de noviembre de 2026",
+  "url": "https://rss.com/podcasts/resumen-ia-de-la-manana/3365435",
+  "fecha": "2026-11-28T14:02:52+00:00",
+  "fuente": "Resumen IA de la mañana",
+  "fuente_id": "resumen-ia-de-la-ma-ana",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-11-29",
+  "interes": "?"
+ },
+ {
+  "titulo": "Qué hacen dos programadores con la IA cuando nadie los ve",
+  "url": "https://webreactiva.com",
+  "fecha": "2026-11-29T11:14:05+00:00",
+  "fuente": "Web Reactiva",
+  "fuente_id": "web-reactiva",
+  "idioma": "es",
+  "cat": "desarrollo",
+  "dia": "2026-11-29",
+  "interes": "?"
+ },
+ {
   "titulo": "China ya fabrica casi una de cada once memorias DRAM del mundo y la IA le está pagando la fábrica",
   "url": "https://www.xataka.com/componentes/china-fabrica-casi-cada-once-memorias-dram-mundo-ia-le-esta-pagando-fabrica",
   "fecha": "2026-11-28T11:00:26+00:00",
