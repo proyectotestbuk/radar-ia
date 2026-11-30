@@ -6,9 +6,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "agentes",
   "dia": "2026-11-29",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "MCP oficial del INE para agentes"
  },
  {
   "titulo": "Code-driven AI illustrations are more useful than images from dedicated image models",
@@ -19,7 +20,8 @@
   "idioma": "en",
   "cat": "multimedia",
   "dia": "2026-11-29",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Ilustraciones generadas con código, técnica útil"
  },
  {
   "titulo": "datasette-charts-pie 0.1a0",
@@ -28,9 +30,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-11-29",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Versión alfa de plugin menor"
  },
  {
   "titulo": "¡GTA VI para PC es una realidad! 🤯 Pero no es oficial de Rockstar... Varios programadores han cons",
@@ -39,9 +42,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "desarrollo",
+  "cat": "otros",
   "dia": "2026-11-29",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Clickbait sobre GTA VI no oficial"
  },
  {
   "titulo": "Resumen IA de la mañana – 28 de noviembre de 2026",
@@ -52,7 +56,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-11-29",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Resumen genérico sin contenido concreto"
  },
  {
   "titulo": "Qué hacen dos programadores con la IA cuando nadie los ve",
@@ -63,7 +68,8 @@
   "idioma": "es",
   "cat": "desarrollo",
   "dia": "2026-11-29",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Titular vago, sin datos concretos"
  },
  {
   "titulo": "China ya fabrica casi una de cada once memorias DRAM del mundo y la IA le está pagando la fábrica",
