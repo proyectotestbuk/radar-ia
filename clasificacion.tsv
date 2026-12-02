@@ -4646,3 +4646,43 @@ https://tokenizadospodcast.com/podcast/tokenizados-34.mp3	agentes	nada	Pódcast 
 https://rss.com/podcasts/resumen-ia-de-la-manana/3369732	otros	nada	Resumen diario genérico sin contenido concreto
 https://rss.com/podcasts/resumen-ia-de-la-manana/3367260	otros	nada	Resumen diario genérico sin contenido concreto
 https://www.youtube.com/watch?v=qZ2tkItN5Us	agentes	nada	Plan personal de un creador, sin datos
+https://www.xataka.com/empresas-y-economia/china-ha-decidido-restringir-exportaciones-algunos-sus-robots-avanzados	negocio	nada	restricción comercial china, sin efecto aquí
+https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos	negocio	nada	exportaciones coreanas, economía sin efecto práctico
+https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios	negocio	nada	quiebra y subasta de datos, polémica
+https://www.xataka.com/empresas-y-economia/nvidia-tiene-listo-su-servidor-ia-para-espacio-viajara-satelite-spacex-ano-que-viene	negocio	nada	hardware espacial de Nvidia, sin utilidad práctica
+https://www.xataka.com/aplicaciones/elon-musk-pago-60-000-millones-cursor-se-ha-quedado-todo-nombre-ahora-grok-build	negocio	nada	adquisición y cambio de nombre, rumor sin detalles
+https://www.xataka.com/robotica-e-ia/nuevo-malware-no-solo-roba-tus-contrasenas-tambien-le-pregunta-a-ia-cuanto-vales-para-atacarte-mejor	otros	medio	malware que usa IA para perfilar víctimas
+https://www.xataka.com/robotica-e-ia/anthropic-openai-tratan-algunas-matematicas-como-material-sensible-cifrado-internet-depende-ellas	otros	nada	noticia exagerada sin acción práctica
+https://www.xataka.com/videojuegos/valve-cancela-festival-demos-steam-febrero-plataforma-se-ahoga-volumen-juegos-hechos-ia	negocio	nada	festival de Steam, sin efecto para él
+https://www.xataka.com/robotica-e-ia/google-fin-compite-serio-claude-code-codex-he-vuelto-a-antigravity-gemini-4-solo-le-pido-cosa	claude	medio	comparativa de agentes de programación, opinión
+https://www.xataka.com/robotica-e-ia/anthropic-ha-desvelado-su-hallazgo-claude-ha-descubierto-ataque-teorico-fundamentos-dos-estandares-poscuanticos	claude	medio	hallazgo de Anthropic sobre criptografía, sin impacto práctico
+https://simonwillison.net/2026/Dec/1/ty/	desarrollo	medio	type checker Python 1.0, útil si programa
+https://simonwillison.net/2026/Dec/1/at-protocol-spaces/	otros	nada	protocolo social sin relación con su trabajo
+https://simonwillison.net/2026/Dec/1/josh-dunsterville/	otros	nada	cita sin contexto suficiente
+https://simonwillison.net/2026/Dec/1/datasette/	datos	nada	alfa de datasette sin cambios relevantes
+https://simonwillison.net/2026/Nov/30/week-progress/	otros	nada	titular sin contenido identificable
+https://huggingface.co/blog/allenai/dr-tulu2	modelos	medio	agente de investigación abierto, revisar tamaño
+https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra	agentes	medio	configuración de harness para agentes, técnico
+https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026	modelos	medio	panorama de modelos abiertos, contexto útil
+https://importai.substack.com/p/import-ai-483-googles-self-healing	otros	nada	boletín variado sin foco accionable
+https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/	modelos	nada	entrevista sobre Gemini 4, sin datos
+https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/	otros	nada	ensayo de opinión sobre IA
+https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/	otros	nada	divulgación de neurociencia, sin aplicación
+https://www.oneusefulthing.org/p/the-organizational-ai-gap	formacion	medio	adopción de IA en organizaciones, útil para charlas
+https://www.youtube.com/shorts/v7nvfb1sAMA	claude	nada	vídeo de caso de uso, sin novedad
+https://www.youtube.com/watch?v=WPWZ8tqrd3Y	otros	nada	vídeo divulgativo sobre medicina
+https://www.youtube.com/shorts/K2IxihMHFZ8	claude	nada	contenido de marketing, sin novedad técnica
+https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise	claude	medio	proyectos de Claude en planes Team/Enterprise
+https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud	publico	nada	sector público de EE. UU., sin efecto aquí
+https://code.claude.com/docs/en/changelog#2-1-334	claude	medio	nueva versión de Claude Code, revisar cambios
+https://code.claude.com/docs/en/changelog#2-1-333	claude	nada	versión superada por la 2.1.334
+https://www.youtube.com/watch?v=qa_EybM7row	otros	nada	titular clickbait
+https://www.youtube.com/watch?v=ZazdeieY0Vo	claude	medio	cómo trabaja el equipo de Claude Code
+https://www.youtube.com/watch?v=GXpm9qKXmRs	otros	nada	repetición de la noticia criptográfica
+https://www.youtube.com/shorts/0JdJ5YtI3ac	claude	alto	skill que dibuja arquitectura desde un stack
+https://www.youtube.com/watch?v=PalDqvYCV7Y	negocio	nada	titular alarmista sobre OpenAI y Anthropic
+https://podcasters.spotify.com/pod/show/tertul-ia/episodes/108-ChatGPT-cumple-4--RSA-tiembla-y-Character-AI-subasta-tus-chats-e3ta41f	otros	nada	pódcast que repite noticias ya cubiertas
+https://pochocosta.com/podcast/estado-de-la-ia-nuevos-modelos-y-agentes-que-compran-y-llaman-por-vos/	agentes	nada	resumen vago sin datos concretos
+https://pochocosta.com/podcast/asi-uso-la-ia-hoy-chatgpt-claude-y-grok-bot/	otros	nada	uso personal de chatbots, sin datos
+https://rss.com/podcasts/resumen-ia-de-la-manana/3373005	otros	nada	resumen genérico sin contenido propio
+https://www.youtube.com/watch?v=I2uKGtp57r8	claude	alto	buenas prácticas de Claude Code aplicables

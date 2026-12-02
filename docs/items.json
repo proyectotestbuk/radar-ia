@@ -6,9 +6,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "restricción comercial china, sin efecto aquí"
  },
  {
   "titulo": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
@@ -17,9 +18,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "exportaciones coreanas, economía sin efecto práctico"
  },
  {
   "titulo": "Character AI está en quiebra y se le ha ocurrido la genial idea de subastar las conversaciones privadas de más de 21 millones de usuarios",
@@ -30,7 +32,8 @@
   "idioma": "es",
   "cat": "negocio",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "quiebra y subasta de datos, polémica"
  },
  {
   "titulo": "Nvidia ya tiene listo su servidor de IA para el espacio: viajará en un satélite de SpaceX el año que viene",
@@ -41,7 +44,8 @@
   "idioma": "es",
   "cat": "negocio",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "hardware espacial de Nvidia, sin utilidad práctica"
  },
  {
   "titulo": "Elon Musk pagó 60.000 millones por Cursor y se ha quedado con todo menos con el nombre: ahora es Grok Build",
@@ -50,9 +54,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "negocio",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "adquisición y cambio de nombre, rumor sin detalles"
  },
  {
   "titulo": "Un nuevo malware no solo roba tus contraseñas: también le pregunta a una IA cuánto vales para atacarte mejor",
@@ -63,7 +68,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "malware que usa IA para perfilar víctimas"
  },
  {
   "titulo": "Anthropic y OpenAI ya tratan algunas matemáticas como material sensible. El cifrado de Internet depende de ellas",
@@ -72,9 +78,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "otros",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "noticia exagerada sin acción práctica"
  },
  {
   "titulo": "Valve cancela el festival de demos de Steam de febrero: la plataforma se ahoga ante el volumen de juegos hechos con IA",
@@ -83,9 +90,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "festival de Steam, sin efecto para él"
  },
  {
   "titulo": "Google por fin compite en serio con Claude Code y Codex: he vuelto a Antigravity con Gemini 4 y solo le pido una cosa",
@@ -96,7 +104,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "comparativa de agentes de programación, opinión"
  },
  {
   "titulo": "Anthropic ha desvelado su hallazgo: Claude ha descubierto un ataque teórico contra los fundamentos de dos estándares poscuánticos",
@@ -107,7 +116,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "hallazgo de Anthropic sobre criptografía, sin impacto práctico"
  },
  {
   "titulo": "ty 1.0",
@@ -116,9 +126,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "type checker Python 1.0, útil si programa"
  },
  {
   "titulo": "AT Protocol: The Spaces Public Beta is Now Live",
@@ -129,7 +140,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "protocolo social sin relación con su trabajo"
  },
  {
   "titulo": "Quoting Josh Dunsterville",
@@ -140,7 +152,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "cita sin contexto suficiente"
  },
  {
   "titulo": "datasette 1.0a45",
@@ -149,9 +162,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "alfa de datasette sin cambios relevantes"
  },
  {
   "titulo": "Week Progress",
@@ -162,7 +176,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular sin contenido identificable"
  },
  {
   "titulo": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
@@ -171,9 +186,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "agentes",
+  "cat": "modelos",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "agente de investigación abierto, revisar tamaño"
  },
  {
   "titulo": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
@@ -182,9 +198,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "agentes",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "configuración de harness para agentes, técnico"
  },
  {
   "titulo": "State of Open Source on Hugging Face: Fall 2026",
@@ -193,9 +210,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "modelos",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "panorama de modelos abiertos, contexto útil"
  },
  {
   "titulo": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
@@ -206,7 +224,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "boletín variado sin foco accionable"
  },
  {
   "titulo": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
@@ -217,7 +236,8 @@
   "idioma": "en",
   "cat": "modelos",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "entrevista sobre Gemini 4, sin datos"
  },
  {
   "titulo": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
@@ -228,7 +248,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "ensayo de opinión sobre IA"
  },
  {
   "titulo": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
@@ -239,7 +260,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "divulgación de neurociencia, sin aplicación"
  },
  {
   "titulo": "The Organizational AI Gap",
@@ -248,9 +270,10 @@
   "fuente": "One Useful Thing (Mollick)",
   "fuente_id": "one-useful-thing-mollick",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "formacion",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "adopción de IA en organizaciones, útil para charlas"
  },
  {
   "titulo": "A season on the farm with AI",
@@ -259,9 +282,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "vídeo de caso de uso, sin novedad"
  },
  {
   "titulo": "How AI is being used in medical research",
@@ -270,9 +294,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "vídeo divulgativo sobre medicina"
  },
  {
   "titulo": "The Claude founders playbook",
@@ -283,7 +308,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "contenido de marketing, sin novedad técnica"
  },
  {
   "titulo": "Claude projects are now in beta on Team and Enterprise plans",
@@ -294,7 +320,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "proyectos de Claude en planes Team/Enterprise"
  },
  {
   "titulo": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
@@ -305,7 +332,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "sector público de EE. UU., sin efecto aquí"
  },
  {
   "titulo": "2.1.334",
@@ -314,9 +342,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "nueva versión de Claude Code, revisar cambios"
  },
  {
   "titulo": "2.1.333",
@@ -325,9 +354,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "versión superada por la 2.1.334"
  },
  {
   "titulo": "Los Programadores Están MEJOR de lo que Crees",
@@ -336,9 +366,10 @@
   "fuente": "Alpaca Tech",
   "fuente_id": "alpaca-tech",
   "idioma": "es",
-  "cat": "desarrollo",
+  "cat": "otros",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular clickbait"
  },
  {
   "titulo": "Así Trabajan los Ingenieros que Crearon Claude Code",
@@ -349,7 +380,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "cómo trabaja el equipo de Claude Code"
  },
  {
   "titulo": "Una IA encontró un error en la criptografía del futuro",
@@ -360,7 +392,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "repetición de la noticia criptográfica"
  },
  {
   "titulo": "Describe tu stack en una frase y tu IA te dibuja toda tu arquitectura 🤯 ¿Cómo? Con la skill de Sta",
@@ -371,7 +404,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "skill que dibuja arquitectura desde un stack"
  },
  {
   "titulo": "OpenAI y Anthropic en apuros: La verdad sobre sus nuevos modelos",
@@ -380,9 +414,10 @@
   "fuente": "MoureDev",
   "fuente_id": "mouredev",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "negocio",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular alarmista sobre OpenAI y Anthropic"
  },
  {
   "titulo": "#108 ChatGPT cumple 4, RSA tiembla y Character AI subasta tus chats",
@@ -391,9 +426,10 @@
   "fuente": "La Tertul-IA (pódcast)",
   "fuente_id": "la-tertul-ia-p-dcast",
   "idioma": "es",
-  "cat": "modelos",
+  "cat": "otros",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "pódcast que repite noticias ya cubiertas"
  },
  {
   "titulo": "Estado de la IA: nuevos modelos y agentes que compran y llaman por vos",
@@ -404,7 +440,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen vago sin datos concretos"
  },
  {
   "titulo": "Así uso la IA hoy: ChatGPT, Claude y Grok Bot",
@@ -413,9 +450,10 @@
   "fuente": "Inteligencia Artificial (Pocho Costa)",
   "fuente_id": "inteligencia-artificial-pocho-costa",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "otros",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "uso personal de chatbots, sin datos"
  },
  {
   "titulo": "Resumen IA de la mañana – 1 de diciembre de 2026",
@@ -426,7 +464,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen genérico sin contenido propio"
  },
  {
   "titulo": "How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)",
@@ -437,7 +476,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-02",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "buenas prácticas de Claude Code aplicables"
  },
  {
   "titulo": "Obsidian no quería meter una IA nativa en su app de notas. En su lugar, ahora deja conectar agentes para que cada usuario decida",
