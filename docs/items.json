@@ -259,9 +259,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "modelos",
+  "cat": "otros",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "anécdota personal sobre gadget de ChatGPT"
  },
  {
   "titulo": "Anthropic no ha conseguido comprar los datos de las biotech. Así que ha escogido otra vía: sentarse a su lado mientras trabajan",
@@ -272,7 +273,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "estrategia de Anthropic, sin aplicación práctica"
  },
  {
   "titulo": "Los Dots de ChatGPT por fin llegan a España: los usuarios Plus y Pro ya tienen acceso a su agente",
@@ -283,7 +285,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "lanzamiento de ChatGPT, no es Claude ni local"
  },
  {
   "titulo": "Una locutora alquila su voz a la IA. Solo le llevó un día de grabación y ahora gana casi 5.000 dólares al mes sin decir una palabra",
@@ -294,7 +297,8 @@
   "idioma": "es",
   "cat": "multimedia",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "clonación de voz, contexto para Diky"
  },
  {
   "titulo": "Taiwán vota a favor de recuperar la energía nuclear en plena fiebre de la IA",
@@ -305,7 +309,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "política energética ajena, sin efecto aquí"
  },
  {
   "titulo": "Anthropic no quiere que frenemos la IA: quiere que le tengamos miedo a la suya",
@@ -316,7 +321,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sin datos, marketing"
  },
  {
   "titulo": "Amazon no ha conseguido el mejor modelo de IA del mundo. Con Ergo ha hecho otra cosa: liberar uno muy rápido y muy barato",
@@ -327,7 +333,8 @@
   "idioma": "es",
   "cat": "modelos",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "modelo abierto muy grande, no cabe en local"
  },
  {
   "titulo": "Datasette Charts: Datasette Advent Day 2",
@@ -336,9 +343,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Datasette: explorador de datos útil para DBA"
  },
  {
   "titulo": "datasette 1.0a47",
@@ -347,9 +355,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "versión alfa sin cambios relevantes"
  },
  {
   "titulo": "Large CSV imports in Datasette (Datasette Advent Day 1)",
@@ -358,9 +367,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "importación de CSV grandes en Datasette"
  },
  {
   "titulo": "datasette 1.0a46",
@@ -369,9 +379,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "versión alfa sin cambios relevantes"
  },
  {
   "titulo": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
@@ -382,7 +393,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "agente web visual abierto, contexto útil"
  },
  {
   "titulo": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -391,9 +403,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "modelos",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "benchmark poco concreto, sin datos"
  },
  {
   "titulo": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -404,7 +417,8 @@
   "idioma": "en",
   "cat": "multimedia",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "benchmark de reconocimiento de voz, útil Diky"
  },
  {
   "titulo": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
@@ -415,7 +429,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "reflexión sin datos prácticos"
  },
  {
   "titulo": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
@@ -424,9 +439,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "modelos",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "repetición del modelo Ergo; titular provocador"
  },
  {
   "titulo": "Run Claude on premises via AWS AI Factories",
@@ -437,7 +453,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Claude on-premises en AWS, útil para sector público"
  },
  {
   "titulo": "New ways to build with Claude on AWS",
@@ -448,7 +465,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "anuncio genérico de integración en AWS"
  },
  {
   "titulo": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
@@ -459,7 +477,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "agentes gestionados de Claude, en preview"
  },
  {
   "titulo": "2.1.335",
@@ -468,9 +487,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "nueva versión de Claude Code; revisar changelog"
  },
  {
   "titulo": "Joint statement on transition to post-quantum cryptography",
@@ -479,9 +499,10 @@
   "fuente": "Anthropic — noticias",
   "fuente_id": "anthropic-noticias",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "comunicado sobre criptografía post-cuántica, sin relación"
  },
  {
   "titulo": "El próximo Claude Code va a correr en el espacio",
@@ -492,7 +513,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "rumor o broma sobre Claude Code"
  },
  {
   "titulo": "¿Quién revisa el código que escribe la IA?",
@@ -501,9 +523,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "revisión de código generado por IA, reflexión útil"
  },
  {
   "titulo": "Resumen IA de la mañana – 2 de diciembre de 2026",
@@ -514,7 +537,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen genérico sin contenido propio"
  },
  {
   "titulo": "Your AI Prompts Should Feel a Little Delusional (Apparently)",
@@ -523,9 +547,10 @@
   "fuente": "Cole Medin",
   "fuente_id": "cole-medin",
   "idioma": "en",
-  "cat": "desarrollo",
+  "cat": "otros",
   "dia": "2026-12-03",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular clickbait sin contenido concreto"
  },
  {
   "titulo": "China ha decidido restringir las exportaciones de algunos de sus robots más avanzados",

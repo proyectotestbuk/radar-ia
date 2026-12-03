@@ -4686,3 +4686,28 @@ https://pochocosta.com/podcast/estado-de-la-ia-nuevos-modelos-y-agentes-que-comp
 https://pochocosta.com/podcast/asi-uso-la-ia-hoy-chatgpt-claude-y-grok-bot/	otros	nada	uso personal de chatbots, sin datos
 https://rss.com/podcasts/resumen-ia-de-la-manana/3373005	otros	nada	resumen genérico sin contenido propio
 https://www.youtube.com/watch?v=I2uKGtp57r8	claude	alto	buenas prácticas de Claude Code aplicables
+https://www.xataka.com/robotica-e-ia/pedir-cosas-antes-dormir-encontrarlas-hechas-al-despertar-asi-ha-sido-mi-semana-dot-chatgpt	otros	nada	anécdota personal sobre gadget de ChatGPT
+https://www.xataka.com/robotica-e-ia/anthropic-no-ha-conseguido-comprar-datos-biotech-asi-que-ha-escogido-otra-via-sentarse-a-su-lado-trabajan	claude	nada	estrategia de Anthropic, sin aplicación práctica
+https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente	agentes	nada	lanzamiento de ChatGPT, no es Claude ni local
+https://www.xataka.com/empresas-y-economia/locutora-gana-casi-5-000-dolares-al-mes-alquilando-su-voz-a-empresas-ia-dia-grabacion-ahora-fuente-ingresos-abrir-boca	multimedia	medio	clonación de voz, contexto para Diky
+https://www.xataka.com/energia/taiwan-vota-volver-a-energia-nuclear-justo-cuando-ia-dispara-consumo-electrico-sus-fabricas-chips	otros	nada	política energética ajena, sin efecto aquí
+https://www.xataka.com/opinion/anthropic-no-quiere-que-frenemos-ia-quiere-que-le-tengamos-miedo-a-suya	claude	nada	opinión sin datos, marketing
+https://www.xataka.com/robotica-e-ia/amazon-no-ha-conseguido-mejor-modelo-ia-mundo-ergo-ha-hecho-otra-cosa-liberar-uno-muy-rapido-muy-barato	modelos	medio	modelo abierto muy grande, no cabe en local
+https://simonwillison.net/2026/Dec/2/datasette-charts/	datos	medio	Datasette: explorador de datos útil para DBA
+https://simonwillison.net/2026/Dec/2/datasette/	datos	nada	versión alfa sin cambios relevantes
+https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/	datos	medio	importación de CSV grandes en Datasette
+https://simonwillison.net/2026/Dec/1/datasette-2/	datos	nada	versión alfa sin cambios relevantes
+https://huggingface.co/blog/allenai/molmoweb2	agentes	medio	agente web visual abierto, contexto útil
+https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual	modelos	nada	benchmark poco concreto, sin datos
+https://huggingface.co/blog/voice-code-bench	multimedia	medio	benchmark de reconocimiento de voz, útil Diky
+https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/	otros	nada	reflexión sin datos prácticos
+https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/	modelos	nada	repetición del modelo Ergo; titular provocador
+https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories	claude	medio	Claude on-premises en AWS, útil para sector público
+https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws	claude	nada	anuncio genérico de integración en AWS
+https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock	claude	medio	agentes gestionados de Claude, en preview
+https://code.claude.com/docs/en/changelog#2-1-335	claude	medio	nueva versión de Claude Code; revisar changelog
+https://www.anthropic.com/news/joint-statement-post-quantum-cryptography	otros	nada	comunicado sobre criptografía post-cuántica, sin relación
+https://www.youtube.com/watch?v=DfonuZdusAE	claude	nada	rumor o broma sobre Claude Code
+https://www.youtube.com/watch?v=x_x_mFskzm0	desarrollo	medio	revisión de código generado por IA, reflexión útil
+https://rss.com/podcasts/resumen-ia-de-la-manana/3377641	otros	nada	resumen genérico sin contenido propio
+https://www.youtube.com/watch?v=KNaiEGPfzhc	otros	nada	titular clickbait sin contenido concreto
