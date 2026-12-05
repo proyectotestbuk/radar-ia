@@ -8,7 +8,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "agente de consumo en Telegram, sin uso profesional"
  },
  {
   "titulo": "Pedirle a la IA que edite fotos y texto ya está muy visto, yo quería editar vídeo a golpe de prompt: mi ChatGPT ahora se conecta con CapCut",
@@ -19,7 +20,8 @@
   "idioma": "es",
   "cat": "multimedia",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "edición de vídeo con ChatGPT, consumo general"
  },
  {
   "titulo": "“Hay cosas peores” que romper RSA-2048: por qué el CEO de Cloudflare pide acelerar el cifrado tras los avisos de la NSA sobre la IA",
@@ -28,9 +30,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "negocio",
+  "cat": "otros",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "avisos de la NSA y migración post-cuántica"
  },
  {
   "titulo": "Casi todo Internet ya cifra para la era cuántica. Si lo que se ha roto son las firmas, eso no nos protege",
@@ -41,7 +44,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "contexto sobre criptografía cuántica y firmas"
  },
  {
   "titulo": "Qué es la criptografía post-cuántica y por qué la IA está acelerando el cambio hacia ella",
@@ -50,9 +54,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "formacion",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "explicación de fondo sobre criptografía post-cuántica"
  },
  {
   "titulo": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
@@ -61,9 +66,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "tutorial de Datasette sin novedad relevante"
  },
  {
   "titulo": "datasette-graphql 3.1a0",
@@ -72,9 +78,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "versión alfa de plugin menor, sin impacto"
  },
  {
   "titulo": "Quoting Matthew Prince",
@@ -85,7 +92,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "cita sin contexto, probablemente del mismo tema"
  },
  {
   "titulo": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -94,9 +102,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "modelos",
+  "cat": "local",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "modelo abierto on-device, podría caber en su GPU"
  },
  {
   "titulo": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -105,9 +114,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "multimedia",
+  "cat": "modelos",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "VLM abierto con grounding 3D, contexto útil"
  },
  {
   "titulo": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -116,9 +126,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "local",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "VLM sub-1B para dispositivo, interés moderado"
  },
  {
   "titulo": "Evaluating agents entirely on the Hub",
@@ -129,7 +140,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "evaluación de agentes en Hugging Face Hub"
  },
  {
   "titulo": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
@@ -138,9 +150,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "financiación y valoraciones, sin interés técnico"
  },
  {
   "titulo": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
@@ -149,9 +162,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "modelos",
+  "cat": "agentes",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "charla sobre bot de xAI, sin datos prácticos"
  },
  {
   "titulo": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
@@ -162,7 +176,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "alerta de la NSA para migrar a post-cuántica"
  },
  {
   "titulo": "Inside an 83-year-old submarine",
@@ -171,9 +186,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "documental sin relación con la IA"
  },
  {
   "titulo": "2.1.336",
@@ -182,9 +198,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "nueva versión de Claude Code sin notas visibles"
  },
  {
   "titulo": "Claude trae un avance criptográfico clave: por esto los matemáticos no triunfan en las fiestas",
@@ -195,7 +212,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "clickbait sobre avance criptográfico sin datos"
  },
  {
   "titulo": "Dame 12 Minutos y Te Enseño a Tener Criterio",
@@ -206,7 +224,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "motivacional y opinión, sin contenido técnico"
  },
  {
   "titulo": "Revisar el código con IA está mal (¿o no?)",
@@ -215,9 +234,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sin datos sobre revisión con IA"
  },
  {
   "titulo": "¡Amazon lanza su propio modelo de IA de pesos abiertos para programar! Se llama Ergo 1.0 Tiene 1 bi",
@@ -226,9 +246,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "desarrollo",
+  "cat": "modelos",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "modelo abierto de código, tamaño sin confirmar"
  },
  {
   "titulo": "El supuesto sabotaje de Claude",
@@ -239,7 +260,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "rumor de sabotaje sin fuentes"
  },
  {
   "titulo": "Resumen IA de la mañana – 3 de diciembre de 2026",
@@ -250,7 +272,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-04",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen genérico de noticias del día"
  },
  {
   "titulo": "Pedir las cosas antes de dormir y encontrarlas hechas al despertar: así ha sido mi semana con un Dot de ChatGPT",
