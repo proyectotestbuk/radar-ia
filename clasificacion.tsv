@@ -4734,3 +4734,24 @@ https://www.youtube.com/watch?v=4Zri63nURCs	desarrollo	nada	opinión sin datos s
 https://www.youtube.com/shorts/ySEUHIpCL-w	modelos	medio	modelo abierto de código, tamaño sin confirmar
 https://www.youtube.com/watch?v=ZKiBM46soUg	claude	nada	rumor de sabotaje sin fuentes
 https://rss.com/podcasts/resumen-ia-de-la-manana/3381448	otros	nada	resumen genérico de noticias del día
+https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo	otros	nada	advertencia genérica sin datos ni acción concreta
+https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones	negocio	nada	música y monetización de plataformas, sin impacto práctico
+https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme	otros	nada	encuesta de opinión por país, sin efecto aquí
+https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto	negocio	nada	gasto financiero de OpenAI
+https://simonwillison.net/2026/Dec/5/lawrence-lessig/	otros	nada	cita suelta sin contenido útil
+https://simonwillison.net/2026/Dec/4/talk-python/	desarrollo	medio	episodio sobre Python 3.15, contexto para scripts
+https://simonwillison.net/2026/Dec/4/datasette-lite/	datos	medio	Datasette en WebAssembly, útil para explorar datos
+https://simonwillison.net/2026/Dec/4/november/	otros	nada	newsletter de patrocinadores, sin contenido público
+https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model	modelos	nada	IA física para robótica, sin relación con su trabajo
+https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/	modelos	medio	curva de preentrenamiento de Anthropic, titular poco concreto
+https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/	negocio	nada	inversiones y servicios de empresa
+https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/	modelos	medio	rediseño de leaderboard útil para elegir modelos
+https://claude.com/resources/articles/understanding-the-business-value-of-claude-code	claude	medio	valor de negocio de Claude Code, poco práctico
+https://code.claude.com/docs/en/changelog#2-1-337	claude	medio	nueva versión de Claude Code que usa a diario
+https://www.youtube.com/watch?v=RQRVmHyZJ6s	claude	medio	prueba de Claude Code gratis, posible contexto de uso
+https://www.youtube.com/shorts/AMlfVXmYpFY	otros	nada	clickbait sobre herramienta para estudiantes
+https://www.youtube.com/watch?v=udLoWRLlvmg	claude	nada	opinión del CEO de Anthropic sin datos
+https://www.youtube.com/shorts/PKRtUUSB-tY	otros	nada	clickbait sin contenido
+https://rss.com/podcasts/resumen-ia-de-la-manana/3384229	otros	nada	resumen genérico sin contenido concreto
+https://www.youtube.com/shorts/f2s7AwqAd3Y	datos	medio	coste de tokens en RAG agéntico, útil para Testbuk
+https://www.youtube.com/watch?v=JyM5PgNwF2o	datos	medio	plataformas para RAG en producción, relevante para Testbuk
