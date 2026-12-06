@@ -1,5 +1,115 @@
 [
  {
+  "titulo": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado",
+  "url": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+  "fecha": "2026-12-06T13:02:20+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "modelos",
+  "dia": "2026-12-06",
+  "interes": "?"
+ },
+ {
+  "titulo": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
+  "url": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
+  "fecha": "2026-12-06T08:17:00+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-12-06",
+  "interes": "?"
+ },
+ {
+  "titulo": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+  "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+  "fecha": "2026-12-05T23:57:34+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "agentes",
+  "dia": "2026-12-06",
+  "interes": "?"
+ },
+ {
+  "titulo": "datasette-llm 0.2a0",
+  "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+  "fecha": "2026-12-05T23:12:52+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-06",
+  "interes": "?"
+ },
+ {
+  "titulo": "Quoting Joint statement from OpenAI and Anthropic",
+  "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+  "fecha": "2026-12-05T18:13:53+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "claude",
+  "dia": "2026-12-06",
+  "interes": "?"
+ },
+ {
+  "titulo": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+  "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+  "fecha": "2026-12-06T05:37:01+00:00",
+  "fuente": "Latent Space",
+  "fuente_id": "latent-space",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-06",
+  "interes": "?"
+ },
+ {
+  "titulo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "fecha": "2026-12-05T00:00:00+00:00",
+  "fuente": "Anthropic — noticias",
+  "fuente_id": "anthropic-noticias",
+  "idioma": "en",
+  "cat": "claude",
+  "dia": "2026-12-06",
+  "interes": "?"
+ },
+ {
+  "titulo": "Cada vez le dejamos más cosas a la IA: el código, los tests, los commits… y hasta decidir cómo resol",
+  "url": "https://www.youtube.com/shorts/fSaU8cPkoDs",
+  "fecha": "2026-12-05T18:06:22+00:00",
+  "fuente": "midudev",
+  "fuente_id": "midudev",
+  "idioma": "es",
+  "cat": "desarrollo",
+  "dia": "2026-12-06",
+  "interes": "?"
+ },
+ {
+  "titulo": "Amazon lanza Ergo, su IA abierta para programar: ¿mejor que Opus 5.5?",
+  "url": "https://www.youtube.com/watch?v=coSqcJmRyHM",
+  "fecha": "2026-12-05T15:00:12+00:00",
+  "fuente": "midudev",
+  "fuente_id": "midudev",
+  "idioma": "es",
+  "cat": "desarrollo",
+  "dia": "2026-12-06",
+  "interes": "?"
+ },
+ {
+  "titulo": "Resumen IA de la mañana – 6 de diciembre de 2026",
+  "url": "https://rss.com/podcasts/resumen-ia-de-la-manana/3388353",
+  "fecha": "2026-12-06T14:04:05+00:00",
+  "fuente": "Resumen IA de la mañana",
+  "fuente_id": "resumen-ia-de-la-ma-ana",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-06",
+  "interes": "?"
+ },
+ {
   "titulo": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
   "url": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
   "fecha": "2026-12-05T11:00:26+00:00",
