@@ -4755,3 +4755,31 @@ https://www.youtube.com/shorts/PKRtUUSB-tY	otros	nada	clickbait sin contenido
 https://rss.com/podcasts/resumen-ia-de-la-manana/3384229	otros	nada	resumen genérico sin contenido concreto
 https://www.youtube.com/shorts/f2s7AwqAd3Y	datos	medio	coste de tokens en RAG agéntico, útil para Testbuk
 https://www.youtube.com/watch?v=JyM5PgNwF2o	datos	medio	plataformas para RAG en producción, relevante para Testbuk
+https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia	otros	nada	Afirmación matemática dudosa; sin utilidad práctica
+https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias	otros	nada	Declaración genérica sin datos
+https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia	negocio	nada	Opinión genérica sobre empresas
+https://www.xataka.com/robotica-e-ia/imaginabamos-a-robots-humanoides-trabajando-fabricas-su-mercado-esta-creciendo-tiendas-parques-tematicos	negocio	nada	Mercado de robots; sin efecto práctico
+https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles	negocio	nada	Geopolítica y opinión; sin datos
+https://simonwillison.net/2026/Dec/7/llm-ui-smells/	desarrollo	medio	Patrones de interfaz para apps con LLM
+https://simonwillison.net/2026/Dec/6/datasette-apps/	datos	medio	Apps sobre Datasette/SQLite; útil para DBA
+https://huggingface.co/blog/harness-adapters-for-all	agentes	medio	Adaptadores de harness; contexto para agentes
+https://latent.space/p/aisys/	desarrollo	nada	Ensayo de opinión sin novedad concreta
+https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/	modelos	nada	Listado de papers sin aplicación práctica
+https://www.youtube.com/watch?v=Bicvc1cWDz0	otros	nada	Clickbait de opinión sobre carreras
+https://www.youtube.com/watch?v=EBX9svjMMPA	claude	medio	Posible solución a problemas de calidad de Claude
+https://www.youtube.com/watch?v=I5veS1Frp3I	modelos	medio	Agregado con Qwen 4 local; resto ruido
+https://tokenizadospodcast.com/podcast/tokenizados-35.mp3	otros	nada	Post-cuántica; sin aplicación inmediata
+https://podcasters.spotify.com/pod/show/tertul-ia/episodes/Demasiado-lista-para-su-propio-negocio--Un-tuit-de-Musk--la-NSA--Nvidia-acorralada-y-Bitcoin-hundido-e3tkh2h	negocio	nada	Polémicas, Musk, Bitcoin; ruido
+https://rss.com/podcasts/resumen-ia-de-la-manana/3392001	otros	nada	Resumen diario genérico sin detalle
+https://manugijon.com/podcast/la-ia-ya-va-con-etiqueta/	publico	medio	Etiquetado de contenido IA; relevante para AI Act
+https://www.youtube.com/watch?v=NiFJ-ooQJIo	local	medio	Rendimiento de Mac Studio para inferencia; referencia de hardware
+https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado	otros	nada	Gadget de consumo para amigo invisible
+https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata	otros	nada	Declaraciones vagas sobre cifrado
+https://simonwillison.net/2026/Dec/5/datasette-agent/	datos	medio	Asistente IA para analizar SQLite; útil para DBA
+https://simonwillison.net/2026/Dec/5/datasette-llm/	desarrollo	nada	Versión alpha menor de librería
+https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/	claude	nada	Repetición del comunicado conjunto
+https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/	modelos	nada	Repetición de listado de papers
+https://www.anthropic.com/news/joint-statement-cryptography	claude	medio	Comunicado oficial de Anthropic; contexto de seguridad
+https://www.youtube.com/shorts/fSaU8cPkoDs	desarrollo	nada	Reflexión general sin datos
+https://www.youtube.com/watch?v=coSqcJmRyHM	modelos	medio	Modelo abierto de código; comprobar si cabe en local
+https://rss.com/podcasts/resumen-ia-de-la-manana/3388353	otros	nada	Resumen diario genérico sin detalle

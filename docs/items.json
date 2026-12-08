@@ -1513,9 +1513,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "negocio",
+  "cat": "otros",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Afirmación matemática dudosa; sin utilidad práctica"
  },
  {
   "titulo": "Bill Gates: \"Me sorprendería que haya una semana en los próximos años sin un ciberataque importante en las noticias\"",
@@ -1526,7 +1527,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Declaración genérica sin datos"
  },
  {
   "titulo": "Satya Nadella, CEO de Microsoft: \"Las empresas que ganen no serán las que usen más IA\"",
@@ -1537,7 +1539,8 @@
   "idioma": "es",
   "cat": "negocio",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Opinión genérica sobre empresas"
  },
  {
   "titulo": "Imaginábamos a los robots humanoides trabajando en fábricas. Su mercado está creciendo en tiendas y parques temáticos",
@@ -1546,9 +1549,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Mercado de robots; sin efecto práctico"
  },
  {
   "titulo": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
@@ -1557,9 +1561,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "negocio",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Geopolítica y opinión; sin datos"
  },
  {
   "titulo": "LLM UI Smells & How to Avoid Them",
@@ -1568,9 +1573,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "formacion",
+  "cat": "desarrollo",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Patrones de interfaz para apps con LLM"
  },
  {
   "titulo": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
@@ -1579,9 +1585,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "desarrollo",
+  "cat": "datos",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Apps sobre Datasette/SQLite; útil para DBA"
  },
  {
   "titulo": "Harness Adapters for All, Now!",
@@ -1590,9 +1597,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "agentes",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Adaptadores de harness; contexto para agentes"
  },
  {
   "titulo": "The Case for AI Systems Engineering",
@@ -1601,9 +1609,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Ensayo de opinión sin novedad concreta"
  },
  {
   "titulo": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
@@ -1612,9 +1621,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "modelos",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Listado de papers sin aplicación práctica"
  },
  {
   "titulo": "¿Vale la Pena Aprender a Programar en 2027?",
@@ -1623,9 +1633,10 @@
   "fuente": "Alpaca Tech",
   "fuente_id": "alpaca-tech",
   "idioma": "es",
-  "cat": "desarrollo",
+  "cat": "otros",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Clickbait de opinión sobre carreras"
  },
  {
   "titulo": "Al fin se resolvió el problema #1 de Claude (slop IA)",
@@ -1636,7 +1647,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Posible solución a problemas de calidad de Claude"
  },
  {
   "titulo": "¡Alerta criptográfica! + Qwen 4 local + Nueva red social de Meta + NVIDIA en problema + Laravel Rust",
@@ -1647,7 +1659,8 @@
   "idioma": "es",
   "cat": "modelos",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Agregado con Qwen 4 local; resto ruido"
  },
  {
   "titulo": "Tokenizados #35: La IA adelanta la era post-cuántica",
@@ -1658,7 +1671,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Post-cuántica; sin aplicación inmediata"
  },
  {
   "titulo": "Demasiado lista para su propio negocio. Un tuit de Musk, la NSA, Nvidia acorralada y Bitcoin hundido",
@@ -1669,7 +1683,8 @@
   "idioma": "es",
   "cat": "negocio",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Polémicas, Musk, Bitcoin; ruido"
  },
  {
   "titulo": "Resumen IA de la mañana – 7 de diciembre de 2026",
@@ -1680,7 +1695,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Resumen diario genérico sin detalle"
  },
  {
   "titulo": "IA al día · La IA ya va con etiqueta",
@@ -1689,9 +1705,10 @@
   "fuente": "IA al día (pódcast)",
   "fuente_id": "ia-al-d-a-p-dcast",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "publico",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Etiquetado de contenido IA; relevante para AI Act"
  },
  {
   "titulo": "My M5 Ultra 512GB Mac Studio STATS: Perf, Cost, OWNERSHIP",
@@ -1700,9 +1717,10 @@
   "fuente": "IndyDevDan",
   "fuente_id": "indydevdan",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "local",
   "dia": "2026-12-07",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Rendimiento de Mac Studio para inferencia; referencia de hardware"
  },
  {
   "titulo": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado",
@@ -1711,9 +1729,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "modelos",
+  "cat": "otros",
   "dia": "2026-12-06",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Gadget de consumo para amigo invisible"
  },
  {
   "titulo": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
@@ -1722,9 +1741,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "otros",
   "dia": "2026-12-06",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Declaraciones vagas sobre cifrado"
  },
  {
   "titulo": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
@@ -1733,9 +1753,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "agentes",
+  "cat": "datos",
   "dia": "2026-12-06",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Asistente IA para analizar SQLite; útil para DBA"
  },
  {
   "titulo": "datasette-llm 0.2a0",
@@ -1744,9 +1765,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-06",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Versión alpha menor de librería"
  },
  {
   "titulo": "Quoting Joint statement from OpenAI and Anthropic",
@@ -1757,7 +1779,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-06",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Repetición del comunicado conjunto"
  },
  {
   "titulo": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
@@ -1766,9 +1789,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "modelos",
   "dia": "2026-12-06",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Repetición de listado de papers"
  },
  {
   "titulo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -1779,7 +1803,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-06",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Comunicado oficial de Anthropic; contexto de seguridad"
  },
  {
   "titulo": "Cada vez le dejamos más cosas a la IA: el código, los tests, los commits… y hasta decidir cómo resol",
@@ -1790,7 +1815,8 @@
   "idioma": "es",
   "cat": "desarrollo",
   "dia": "2026-12-06",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Reflexión general sin datos"
  },
  {
   "titulo": "Amazon lanza Ergo, su IA abierta para programar: ¿mejor que Opus 5.5?",
@@ -1799,9 +1825,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "desarrollo",
+  "cat": "modelos",
   "dia": "2026-12-06",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Modelo abierto de código; comprobar si cabe en local"
  },
  {
   "titulo": "Resumen IA de la mañana – 6 de diciembre de 2026",
@@ -1812,7 +1839,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-06",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Resumen diario genérico sin detalle"
  },
  {
   "titulo": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
