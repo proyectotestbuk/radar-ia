@@ -1350,7 +1350,8 @@
   "idioma": "es",
   "cat": "modelos",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Opinión general sin datos concretos"
  },
  {
   "titulo": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
@@ -1359,9 +1360,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "negocio",
+  "cat": "desarrollo",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "CLI útil para LLM desde terminal"
  },
  {
   "titulo": "A web app for running live transcription through Cohere Transcribe 2",
@@ -1370,9 +1372,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "desarrollo",
+  "cat": "multimedia",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "Transcripción en vivo útil para Diky"
  },
  {
   "titulo": "datasette-llm 0.3a0",
@@ -1381,9 +1384,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Versión alfa de plugin sin relevancia"
  },
  {
   "titulo": "Post-quantum SSH on the Hub",
@@ -1394,7 +1398,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Contexto útil sobre SSH resistente cuántico"
  },
  {
   "titulo": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
@@ -1405,7 +1410,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Entrevista de negocio, sin aplicación práctica"
  },
  {
   "titulo": "How Web Time Travel Helps Post-Train Models in Forecasting",
@@ -1414,9 +1420,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "desarrollo",
+  "cat": "modelos",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Investigación de nicho sin aplicación"
  },
  {
   "titulo": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
@@ -1425,9 +1432,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "modelos",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Recopilación académica poco accionable"
  },
  {
   "titulo": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
@@ -1438,7 +1446,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Robótica biomédica fuera de interés"
  },
  {
   "titulo": "2.1.339",
@@ -1447,9 +1456,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Nueva versión de Claude Code; revisar cambios"
  },
  {
   "titulo": "¿Estamos en peligro? La IA y el ataque a la seguridad de internet",
@@ -1460,7 +1470,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Clickbait y opinión sin datos"
  },
  {
   "titulo": "Cómo conseguir experiencia sin trabajo",
@@ -1471,7 +1482,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Consejos de carrera, sin relación"
  },
  {
   "titulo": "Resumen IA de la mañana – 8 de diciembre de 2026",
@@ -1482,7 +1494,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Resumen genérico sin contenido nuevo"
  },
  {
   "titulo": "¿IA local o IA remota? Exprime ambas al máximo",
@@ -1491,9 +1504,10 @@
   "fuente": "atareao con Linux",
   "fuente_id": "atareao-con-linux",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "local",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Comparativa general local frente a remota"
  },
  {
   "titulo": "Claude Has Outgrown Your Claude Code Setup (Fix This Now)",
@@ -1504,7 +1518,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-08",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Título clickbait; posible setup útil Claude Code"
  },
  {
   "titulo": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA",

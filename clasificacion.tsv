@@ -4783,3 +4783,18 @@ https://www.anthropic.com/news/joint-statement-cryptography	claude	medio	Comunic
 https://www.youtube.com/shorts/fSaU8cPkoDs	desarrollo	nada	Reflexión general sin datos
 https://www.youtube.com/watch?v=coSqcJmRyHM	modelos	medio	Modelo abierto de código; comprobar si cabe en local
 https://rss.com/podcasts/resumen-ia-de-la-manana/3388353	otros	nada	Resumen diario genérico sin detalle
+https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea	modelos	nada	Opinión general sin datos concretos
+https://simonwillison.net/2026/Dec/7/llm/	desarrollo	alto	CLI útil para LLM desde terminal
+https://simonwillison.net/2026/Dec/7/transcribe-2/	multimedia	alto	Transcripción en vivo útil para Diky
+https://simonwillison.net/2026/Dec/7/datasette-llm-2/	datos	nada	Versión alfa de plugin sin relevancia
+https://huggingface.co/blog/ssh-post-quantum	otros	medio	Contexto útil sobre SSH resistente cuántico
+https://latent.space/p/apify/	agentes	nada	Entrevista de negocio, sin aplicación práctica
+https://latent.space/p/time-travel/	modelos	nada	Investigación de nicho sin aplicación
+https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/	modelos	nada	Recopilación académica poco accionable
+https://latent.space/p/multiply/	otros	nada	Robótica biomédica fuera de interés
+https://code.claude.com/docs/en/changelog#2-1-339	claude	medio	Nueva versión de Claude Code; revisar cambios
+https://www.youtube.com/watch?v=KWIhff3_Rkw	otros	nada	Clickbait y opinión sin datos
+https://www.youtube.com/shorts/-AXT_-bA4Ho	otros	nada	Consejos de carrera, sin relación
+https://rss.com/podcasts/resumen-ia-de-la-manana/3396000	otros	nada	Resumen genérico sin contenido nuevo
+https://atareao.es/podcast/ia-local-o-ia-remota-exprime-ambas-al-maximo/	local	medio	Comparativa general local frente a remota
+https://www.youtube.com/watch?v=-K91f75tYjU	claude	medio	Título clickbait; posible setup útil Claude Code
