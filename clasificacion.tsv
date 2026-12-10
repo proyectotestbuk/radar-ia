@@ -4798,3 +4798,33 @@ https://www.youtube.com/shorts/-AXT_-bA4Ho	otros	nada	Consejos de carrera, sin r
 https://rss.com/podcasts/resumen-ia-de-la-manana/3396000	otros	nada	Resumen genérico sin contenido nuevo
 https://atareao.es/podcast/ia-local-o-ia-remota-exprime-ambas-al-maximo/	local	medio	Comparativa general local frente a remota
 https://www.youtube.com/watch?v=-K91f75tYjU	claude	medio	Título clickbait; posible setup útil Claude Code
+https://www.xataka.com/robotica-e-ia/como-tener-tu-dot-chatgpt-que-necesitas-todo-que-puedes-hacer-este-agente-ia	agentes	nada	Producto de consumo de ChatGPT, sin efecto aquí
+https://www.xataka.com/robotica-e-ia/cia-crea-unidad-secreta-para-ayudar-a-anthropic-openai-google-meta-china	otros	nada	Geopolítica sobre la CIA, sin utilidad práctica
+https://www.xataka.com/seguridad/microsoft-ha-pedido-que-regulen-ia-que-verdad-propone-que-control-pase-su-nube	publico	nada	Postura de Microsoft sobre regulación, opinión sin datos
+https://www.xataka.com/analisis/he-usado-rtx-5090-durante-mes-solo-para-ia-hoy-mejor-forma-tener-ia-local-potente-muy-muy-rapida	local	medio	Review de hardware local útil para comparar equipos
+https://www.xataka.com/empresas-y-economia/samsung-acaba-anunciar-mayor-compra-su-historia-no-empresa-chips-inteligencia-artificial	negocio	nada	Compra empresarial de Samsung, sin relación
+https://www.xataka.com/seguridad/anthropic-actualiza-condiciones-uso-claude-prohibe-utilizarlo-para-vulnerar-criptografia-uso-generalizado	claude	medio	Cambio en condiciones de uso de Claude
+https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis	publico	nada	Propuesta de prohibir usos de IA, sin datos
+https://simonwillison.net/2026/Dec/9/datasette/	datos	nada	Versión alfa de Datasette, sin cambios claros
+https://simonwillison.net/2026/Dec/9/dbshare-town/	datos	nada	Publicar SQLite en Bluesky, curiosidad sin aplicación
+https://simonwillison.net/2026/Dec/8/the-datasette-json-api/	datos	medio	Guía de API de Datasette sobre SQLite
+https://simonwillison.net/2026/Dec/8/earshot/	multimedia	alto	STT en dispositivo, candidato para Diky
+https://simonwillison.net/2026/Dec/8/anthropic/	claude	nada	Cita sin contenido, no aporta nada
+https://simonwillison.net/2026/Dec/8/datasette/	datos	nada	Versión antigua de Datasette, sin novedades
+https://simonwillison.net/2026/Dec/7/datasette-release-notes/	datos	nada	Utilidad menor de Datasette, poco relevante
+https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up	agentes	medio	Framework de agentes con contexto útil
+https://huggingface.co/blog/recall-eval	datos	alto	Evaluación de memoria para RAG de agentes
+https://huggingface.co/blog/allenai/specter3	datos	medio	Embeddings especializados en ciencia y patentes
+https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/	multimedia	nada	Titular sin datos concretos del modelo de imagen
+https://claude.com/resources/articles/claude-tag-generally-available-in-slack	claude	medio	Claude en Slack, contexto útil
+https://claude.com/resources/articles/intuit-quickbooks-in-claude	claude	nada	Conector contable, no aplica a su trabajo
+https://claude.com/resources/articles/workload-authorization-grant	agentes	medio	Estándar de acceso seguro para agentes
+https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents	formacion	medio	Explicación de cómo crear agentes con IA
+https://code.claude.com/docs/en/changelog#2-1-340	claude	medio	Nueva versión de Claude Code sin detalles
+https://claude.dev/blog/unhobbling-agent-harnesses/	agentes	alto	Diseño de harness de agentes, aplicable a Claude Code
+https://claude.dev/blog/our-prs-doubled-every-45-days/	desarrollo	medio	Revisión de código con IA a escala
+https://www.youtube.com/watch?v=TiPlBhfr2g8	otros	nada	Titular de opinión sin datos
+https://www.youtube.com/watch?v=N1U1Sut7KTw	otros	nada	Clickbait sobre seguridad de Internet
+https://www.youtube.com/watch?v=0hsbPBLgMKQ	agentes	alto	Tutorial práctico de equipos de agentes con Claude Code
+https://pochocosta.com/podcast/la-ia-de-google-explicada-gemini-gmail-docs-y-sheets/	otros	nada	Divulgación de Gemini para consumidores
+https://rss.com/podcasts/resumen-ia-de-la-manana/3399774	otros	nada	Resumen agregado sin contenido propio

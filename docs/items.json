@@ -1020,7 +1020,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Producto de consumo de ChatGPT, sin efecto aquí"
  },
  {
   "titulo": "La CIA crea una unidad secreta para ayudar a Anthropic, OpenAI, Google y Meta contra China",
@@ -1029,9 +1030,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "otros",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Geopolítica sobre la CIA, sin utilidad práctica"
  },
  {
   "titulo": "Microsoft ha pedido que regulen la IA. Lo que de verdad propone es que el control pase por su nube",
@@ -1040,9 +1042,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "publico",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Postura de Microsoft sobre regulación, opinión sin datos"
  },
  {
   "titulo": "He usado una RTX 5090 durante un mes solo para IA: es hoy la mejor forma de tener una IA local potente y muy, muy rápida",
@@ -1053,7 +1056,8 @@
   "idioma": "es",
   "cat": "local",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Review de hardware local útil para comparar equipos"
  },
  {
   "titulo": "Samsung acaba de anunciar la mayor compra de su historia. No es una empresa de chips ni de inteligencia artificial",
@@ -1062,9 +1066,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Compra empresarial de Samsung, sin relación"
  },
  {
   "titulo": "Anthropic actualiza las condiciones de uso de Claude y prohíbe utilizarlo para “vulnerar la criptografía de uso generalizado”",
@@ -1075,7 +1080,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Cambio en condiciones de uso de Claude"
  },
  {
   "titulo": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
@@ -1086,7 +1092,8 @@
   "idioma": "es",
   "cat": "publico",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Propuesta de prohibir usos de IA, sin datos"
  },
  {
   "titulo": "datasette 1.0a48",
@@ -1095,9 +1102,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Versión alfa de Datasette, sin cambios claros"
  },
  {
   "titulo": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
@@ -1108,7 +1116,8 @@
   "idioma": "en",
   "cat": "datos",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Publicar SQLite en Bluesky, curiosidad sin aplicación"
  },
  {
   "titulo": "The Datasette JSON API (Datasette Advent Day 8)",
@@ -1117,9 +1126,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "desarrollo",
+  "cat": "datos",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Guía de API de Datasette sobre SQLite"
  },
  {
   "titulo": "Earshot: speech to text that stays on your device",
@@ -1130,7 +1140,8 @@
   "idioma": "en",
   "cat": "multimedia",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "STT en dispositivo, candidato para Diky"
  },
  {
   "titulo": "Quoting Anthropic",
@@ -1141,7 +1152,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Cita sin contenido, no aporta nada"
  },
  {
   "titulo": "datasette 0.65.7",
@@ -1150,9 +1162,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Versión antigua de Datasette, sin novedades"
  },
  {
   "titulo": "Datasette release notes to Markdown",
@@ -1161,9 +1174,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "modelos",
+  "cat": "datos",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Utilidad menor de Datasette, poco relevante"
  },
  {
   "titulo": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
@@ -1174,7 +1188,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Framework de agentes con contexto útil"
  },
  {
   "titulo": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
@@ -1183,9 +1198,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "agentes",
+  "cat": "datos",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "Evaluación de memoria para RAG de agentes"
  },
  {
   "titulo": "SPECTER3: Embeddings for scientific search and patent retrieval",
@@ -1196,7 +1212,8 @@
   "idioma": "en",
   "cat": "datos",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Embeddings especializados en ciencia y patentes"
  },
  {
   "titulo": "[AINews] Nano Banana 3: Editability is All You Need",
@@ -1205,9 +1222,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "multimedia",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Titular sin datos concretos del modelo de imagen"
  },
  {
   "titulo": "Claude Tag is now generally available in Slack",
@@ -1218,7 +1236,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Claude en Slack, contexto útil"
  },
  {
   "titulo": "Bringing QuickBooks Financial Platform into Claude",
@@ -1229,7 +1248,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Conector contable, no aplica a su trabajo"
  },
  {
   "titulo": "Workload Authorization Grant: an open standard for secure agent access",
@@ -1240,7 +1260,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Estándar de acceso seguro para agentes"
  },
  {
   "titulo": "How Anthropic's engineers turn ideas into AI agents",
@@ -1249,9 +1270,10 @@
   "fuente": "Claude — artículos",
   "fuente_id": "claude-art-culos",
   "idioma": "en",
-  "cat": "claude",
+  "cat": "formacion",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Explicación de cómo crear agentes con IA"
  },
  {
   "titulo": "2.1.340",
@@ -1260,9 +1282,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Nueva versión de Claude Code sin detalles"
  },
  {
   "titulo": "Unhobbling agent harnesses",
@@ -1273,7 +1296,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "Diseño de harness de agentes, aplicable a Claude Code"
  },
  {
   "titulo": "Our PRs doubled every 45 days. Here's how code review kept up.",
@@ -1284,7 +1308,8 @@
   "idioma": "en",
   "cat": "desarrollo",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Revisión de código con IA a escala"
  },
  {
   "titulo": "Ingeniera de SpaceX: La IA Ya No Se Usa Así",
@@ -1295,7 +1320,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Titular de opinión sin datos"
  },
  {
   "titulo": "¿La IA acaba de romper la seguridad de Internet?",
@@ -1306,7 +1332,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Clickbait sobre seguridad de Internet"
  },
  {
   "titulo": "Crea tu propio equipo de Agentes de IA con Claude Code, OpenCode y Codex",
@@ -1315,9 +1342,10 @@
   "fuente": "MoureDev",
   "fuente_id": "mouredev",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "agentes",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "Tutorial práctico de equipos de agentes con Claude Code"
  },
  {
   "titulo": "La IA de Google explicada: Gemini, Gmail, Docs y Sheets",
@@ -1326,9 +1354,10 @@
   "fuente": "Inteligencia Artificial (Pocho Costa)",
   "fuente_id": "inteligencia-artificial-pocho-costa",
   "idioma": "es",
-  "cat": "formacion",
+  "cat": "otros",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Divulgación de Gemini para consumidores"
  },
  {
   "titulo": "Resumen IA de la mañana – 9 de diciembre de 2026",
@@ -1339,7 +1368,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-09",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Resumen agregado sin contenido propio"
  },
  {
   "titulo": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea",
