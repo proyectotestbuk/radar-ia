@@ -4828,3 +4828,38 @@ https://www.youtube.com/watch?v=N1U1Sut7KTw	otros	nada	Clickbait sobre seguridad
 https://www.youtube.com/watch?v=0hsbPBLgMKQ	agentes	alto	Tutorial práctico de equipos de agentes con Claude Code
 https://pochocosta.com/podcast/la-ia-de-google-explicada-gemini-gmail-docs-y-sheets/	otros	nada	Divulgación de Gemini para consumidores
 https://rss.com/podcasts/resumen-ia-de-la-manana/3399774	otros	nada	Resumen agregado sin contenido propio
+https://www.xataka.com/empresas-y-economia/gran-empresa-software-ha-dejado-admitir-nuevos-alumnos-programacion-ahora-quiere-ensenar-a-disenar-chips	negocio	nada	noticia empresarial sin utilidad práctica
+https://www.xataka.com/empresas-y-economia/openai-ha-publicado-nuevo-estudio-midiendo-cuanta-energia-agua-consume-cada-consulta-a-chatgpt	modelos	medio	datos de consumo energético de ChatGPT
+https://www.xataka.com/empresas-y-economia/cientos-miles-millones-dolares-sabemos-coste-estimado-anthropic-para-romper-cifrado-ecc	otros	nada	especulación de coste sin datos
+https://www.xataka.com/robotica-e-ia/microsoft-alerta-que-agentes-ia-han-empezado-a-hablar-ellos-idioma-que-no-entendemos-se-llama-neuralese	agentes	nada	sensacionalismo sin detalles técnicos
+https://simonwillison.net/2026/Dec/10/claude-model-4/	claude	medio	cita de Claude, contexto escaso
+https://simonwillison.net/2026/Dec/10/donate/	otros	nada	campaña de fondos de la PSF
+https://simonwillison.net/2026/Dec/9/running-local-llms/	local	alto	guía práctica con Qwen local y datos
+https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/	local	nada	versión alfa menor sin cambios relevantes
+https://simonwillison.net/2026/Dec/9/datasette-llama-server/	local	medio	plugin nuevo para llama-server, alfa temprana
+https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models	modelos	medio	datos de entrenamiento de Nemotron, contexto
+https://huggingface.co/blog/allenai/google-cloud-neurips	modelos	nada	entrenamiento a gran escala, sin uso práctico
+https://huggingface.co/blog/qvac/transcribepsy2	multimedia	medio	STT multilingüe útil para Diky
+https://huggingface.co/blog/phonon-15-languages	multimedia	medio	TTS con 15 idiomas, relevante para Diky
+https://huggingface.co/blog/color-speech	desarrollo	nada	caso de empresa sin efecto práctico
+https://huggingface.co/blog/evaleval-eu-ai-office	publico	medio	informe normativo del AI Act, contexto útil
+https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx	local	medio	SLMs en hardware GB10, referencia de inferencia
+https://importai.substack.com/p/import-ai-484-semi-autonomous-ai	otros	nada	newsletter variada poco accionable
+https://latent.space/p/decision-models-security/	modelos	nada	titular críptico sin datos claros
+https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/	negocio	nada	hype de métricas de app de consumo
+https://www.youtube.com/shorts/Gydc63v6a5I	claude	medio	posible novedad de Claude, sin detalle
+https://www.youtube.com/watch?v=EGV79NQS7O0	claude	nada	repetición del titular 19
+https://www.youtube.com/watch?v=ghg9q7ptPtg	claude	alto	revisión de código en Claude Code
+https://www.youtube.com/watch?v=fUFePz0A2bs	claude	medio	anuncio de Explore, sin contexto claro
+https://claude.com/resources/articles/async-tools	claude	alto	técnica para agentes que esperan herramientas
+https://claude.com/resources/articles/explore-artifacts	claude	medio	compartir artefactos entre compañeros de Claude
+https://claude.com/resources/articles/microsoft-purview-sensitivity-labels	claude	medio	etiquetas de sensibilidad útiles para cumplimiento
+https://code.claude.com/docs/en/changelog#2-1-341	claude	medio	nueva versión de Claude Code, revisar cambios
+https://cuonda.com/monos-estocasticos/la-nsa-pide-calma-y-muse-vende-todos-mis-bitcoins	otros	nada	humor y clickbait sin contenido
+https://www.youtube.com/watch?v=tW5QAl6dyYM	desarrollo	nada	opinión sensacionalista sin datos
+https://www.youtube.com/watch?v=t1Pfe9jI_Qs	agentes	nada	opinión genérica sobre IA
+https://www.youtube.com/watch?v=Tl1Uohc_Rfs	otros	nada	titular vago sin contenido
+https://www.youtube.com/watch?v=Cqisq1uQvv0	agentes	nada	anécdota sin datos útiles
+https://pochocosta.com/podcast/chatgpt-dot-explicado-como-lo-uso-como-asistente-personal/	otros	nada	asistente de consumo de OpenAI, sin relevancia
+https://rss.com/podcasts/resumen-ia-de-la-manana/3403574	otros	nada	resumen agregado sin contenido propio
+https://www.youtube.com/watch?v=pswPMk4qqr4	agentes	medio	posible defensa práctica de Anthropic, clickbait

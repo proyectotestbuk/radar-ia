@@ -633,9 +633,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "desarrollo",
+  "cat": "negocio",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "noticia empresarial sin utilidad práctica"
  },
  {
   "titulo": "OpenAI ha publicado un nuevo estudio midiendo cuánta energía y agua consume cada consulta a ChatGPT",
@@ -646,7 +647,8 @@
   "idioma": "es",
   "cat": "modelos",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "datos de consumo energético de ChatGPT"
  },
  {
   "titulo": "\"Entre cientos y miles de millones de dólares\": ya sabemos el coste estimado de Anthropic para romper el cifrado ECC",
@@ -655,9 +657,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "otros",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "especulación de coste sin datos"
  },
  {
   "titulo": "Microsoft alerta de que los agentes de IA han empezado a hablar entre ellos en un idioma que no entendemos. Se llama \"neuralese\"",
@@ -668,7 +671,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "sensacionalismo sin detalles técnicos"
  },
  {
   "titulo": "Quoting Claude Model 4",
@@ -679,7 +683,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "cita de Claude, contexto escaso"
  },
  {
   "titulo": "PSF Fundraiser campaign for 2026",
@@ -690,7 +695,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "campaña de fondos de la PSF"
  },
  {
   "titulo": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
@@ -701,7 +707,8 @@
   "idioma": "en",
   "cat": "local",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "guía práctica con Qwen local y datos"
  },
  {
   "titulo": "datasette-llama-server-mac 1.1.1a0",
@@ -712,7 +719,8 @@
   "idioma": "en",
   "cat": "local",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "versión alfa menor sin cambios relevantes"
  },
  {
   "titulo": "datasette-llama-server 0.1a0",
@@ -723,7 +731,8 @@
   "idioma": "en",
   "cat": "local",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "plugin nuevo para llama-server, alfa temprana"
  },
  {
   "titulo": "The Open Data Behind Nemotron Models",
@@ -734,7 +743,8 @@
   "idioma": "en",
   "cat": "modelos",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "datos de entrenamiento de Nemotron, contexto"
  },
  {
   "titulo": "Training the next Olmo with Google Cloud TPUs",
@@ -743,9 +753,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "modelos",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "entrenamiento a gran escala, sin uso práctico"
  },
  {
   "titulo": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -756,7 +767,8 @@
   "idioma": "en",
   "cat": "multimedia",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "STT multilingüe útil para Diky"
  },
  {
   "titulo": "Phonon TTS now speaks 15 languages",
@@ -767,7 +779,8 @@
   "idioma": "en",
   "cat": "multimedia",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "TTS con 15 idiomas, relevante para Diky"
  },
  {
   "titulo": "Accelerating Color’s beta development with open models",
@@ -776,9 +789,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "modelos",
+  "cat": "desarrollo",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "caso de empresa sin efecto práctico"
  },
  {
   "titulo": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
@@ -787,9 +801,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "publico",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "informe normativo del AI Act, contexto útil"
  },
  {
   "titulo": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -798,9 +813,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "modelos",
+  "cat": "local",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "SLMs en hardware GB10, referencia de inferencia"
  },
  {
   "titulo": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
@@ -811,7 +827,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "newsletter variada poco accionable"
  },
  {
   "titulo": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
@@ -822,7 +839,8 @@
   "idioma": "en",
   "cat": "modelos",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular críptico sin datos claros"
  },
  {
   "titulo": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
@@ -831,9 +849,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "modelos",
+  "cat": "negocio",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "hype de métricas de app de consumo"
  },
  {
   "titulo": "Claude Duet: Work has a new rhythm",
@@ -844,7 +863,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "posible novedad de Claude, sin detalle"
  },
  {
   "titulo": "Claude Duet: Work has a new rhythm",
@@ -855,7 +875,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "repetición del titular 19"
  },
  {
   "titulo": "Claude Code Review, explained",
@@ -866,7 +887,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "revisión de código en Claude Code"
  },
  {
   "titulo": "Introducing Explore",
@@ -875,9 +897,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "anuncio de Explore, sin contexto claro"
  },
  {
   "titulo": "Keep agents working while they wait for tools",
@@ -886,9 +909,10 @@
   "fuente": "Claude — artículos",
   "fuente_id": "claude-art-culos",
   "idioma": "en",
-  "cat": "agentes",
+  "cat": "claude",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "técnica para agentes que esperan herramientas"
  },
  {
   "titulo": "Find and build on artifacts your coworkers share",
@@ -897,9 +921,10 @@
   "fuente": "Claude — artículos",
   "fuente_id": "claude-art-culos",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "compartir artefactos entre compañeros de Claude"
  },
  {
   "titulo": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
@@ -910,7 +935,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "etiquetas de sensibilidad útiles para cumplimiento"
  },
  {
   "titulo": "2.1.341",
@@ -919,9 +945,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "nueva versión de Claude Code, revisar cambios"
  },
  {
   "titulo": "La NSA pide calma y Muse vende todos mis bitcoins",
@@ -932,7 +959,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "humor y clickbait sin contenido"
  },
  {
   "titulo": "la programación que conocías murió en 2026",
@@ -943,7 +971,8 @@
   "idioma": "es",
   "cat": "desarrollo",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sensacionalista sin datos"
  },
  {
   "titulo": "La IA ya no quiere responderte, quiere trabajar por ti",
@@ -952,9 +981,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "agentes",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión genérica sobre IA"
  },
  {
   "titulo": "La gran promesa de la IA",
@@ -965,7 +995,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular vago sin contenido"
  },
  {
   "titulo": "Le pedí a una IA que me investigara y encontró esto",
@@ -974,9 +1005,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "agentes",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "anécdota sin datos útiles"
  },
  {
   "titulo": "ChatGPT Dot explicado: cómo lo uso como asistente personal",
@@ -985,9 +1017,10 @@
   "fuente": "Inteligencia Artificial (Pocho Costa)",
   "fuente_id": "inteligencia-artificial-pocho-costa",
   "idioma": "es",
-  "cat": "formacion",
+  "cat": "otros",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "asistente de consumo de OpenAI, sin relevancia"
  },
  {
   "titulo": "Resumen IA de la mañana – 10 de diciembre de 2026",
@@ -998,7 +1031,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen agregado sin contenido propio"
  },
  {
   "titulo": "Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)",
@@ -1007,9 +1041,10 @@
   "fuente": "Cole Medin",
   "fuente_id": "cole-medin",
   "idioma": "en",
-  "cat": "claude",
+  "cat": "agentes",
   "dia": "2026-12-10",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "posible defensa práctica de Anthropic, clickbait"
  },
  {
   "titulo": "Cómo tener tu Dot en ChatGPT: qué necesitas y todo lo que puedes hacer con este agente de IA",
