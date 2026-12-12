@@ -4863,3 +4863,26 @@ https://www.youtube.com/watch?v=Cqisq1uQvv0	agentes	nada	anécdota sin datos út
 https://pochocosta.com/podcast/chatgpt-dot-explicado-como-lo-uso-como-asistente-personal/	otros	nada	asistente de consumo de OpenAI, sin relevancia
 https://rss.com/podcasts/resumen-ia-de-la-manana/3403574	otros	nada	resumen agregado sin contenido propio
 https://www.youtube.com/watch?v=pswPMk4qqr4	agentes	medio	posible defensa práctica de Anthropic, clickbait
+https://www.xataka.com/empresas-y-economia/nvidia-no-quiere-vender-chips-para-ia-quiere-pasar-vender-palas-a-ser-casero-ia	negocio	nada	contrabando de chips y geopolítica
+https://www.xataka.com/empresas-y-economia/dario-amodei-ceo-anthropic-lanza-dardo-indirecto-a-jensen-huang-a-mark-zuckerberg-no-creo-que-entiendan-naturaleza-estos-sistemas	negocio	nada	polémica entre CEOs sin datos
+https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/	desarrollo	medio	vulnerabilidad crítica en librería JSON
+https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/	datos	medio	migraciones de esquema en SQLite
+https://simonwillison.net/2026/Dec/10/sqlite-utils/	datos	nada	versión menor de librería sin cambios claros
+https://huggingface.co/blog/training-swarms-part-2	agentes	medio	análisis conceptual de sistemas multiagente
+https://huggingface.co/blog/hf-s3ream	datos	nada	copia masiva S3 a Hugging Face, sin uso aquí
+https://latent.space/p/lovable/	desarrollo	medio	ingeniería de herramienta vibe coding, contexto
+https://www.youtube.com/watch?v=eog15BLdmh4	claude	nada	vídeo divulgativo genérico
+https://www.youtube.com/watch?v=RgXOg5SzkWM	claude	nada	presentación genérica de Anthropic
+https://www.youtube.com/shorts/qLA1x2ytak8	claude	medio	podcast de Anthropic, contexto general
+https://www.youtube.com/shorts/zwANieI63iM	claude	nada	marketing genérico de Claude
+https://www.youtube.com/shorts/FGnR--LaNJM	claude	alto	novedad de Claude Code: revisión de código
+https://claude.com/resources/articles/claude-duet-waitlist-lifted	claude	medio	nuevo producto Claude Duet, contexto
+https://code.claude.com/docs/en/changelog#2-1-345	claude	medio	nueva versión de Claude Code, revisar cambios
+https://www.anthropic.com/news/risk-report-updates	claude	medio	evaluación de riesgos de seguridad de Anthropic
+https://www.youtube.com/watch?v=AQqoDpL4lTU	claude	nada	titular clickbait sobre Claude Duet
+https://www.youtube.com/watch?v=0KrZ3I_rN0A	agentes	alto	tutorial práctico para crear agentes
+https://www.youtube.com/shorts/OYqP7NSzPkA	agentes	medio	consejo opinable sobre subagentes
+https://pochocosta.com/podcast/como-esta-cambiando-nuestra-forma-de-trabajar-con-la-ia/	otros	nada	opinión general sobre IA en el trabajo
+https://rss.com/podcasts/resumen-ia-de-la-manana/3407409	otros	nada	resumen diario agregado sin detalle
+https://manugijon.com/podcast/la-ia-encuentra-grietas-en-el-candado-de-internet/	otros	medio	IA encuentra fallos de seguridad en internet
+https://www.youtube.com/watch?v=TNUPV_hMCo0	claude	alto	flujo práctico con Claude Code
