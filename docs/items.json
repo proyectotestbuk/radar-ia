@@ -248,9 +248,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "agentes",
+  "cat": "datos",
   "dia": "2026-12-12",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "GraphQL y consultas con agente en Datasette"
  },
  {
   "titulo": "GPT-6.3 Astra",
@@ -261,7 +262,8 @@
   "idioma": "en",
   "cat": "modelos",
   "dia": "2026-12-12",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "repetición del lanzamiento de GPT-6.3 Astra"
  },
  {
   "titulo": "datasette-graphql 3.2a0",
@@ -270,9 +272,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-12",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "alpha de plugin sin cambios relevantes"
  },
  {
   "titulo": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
@@ -281,9 +284,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "multimedia",
+  "cat": "modelos",
   "dia": "2026-12-12",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "GPT-6.3 Astra: 3x más barato, audio y vídeo nativos"
  },
  {
   "titulo": "[AINews] TRACE Act tracks Open Weights Downloads",
@@ -292,9 +296,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "publico",
   "dia": "2026-12-12",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "proyecto de ley EE. UU. sobre descargas de pesos abiertos"
  },
  {
   "titulo": "Get the most out of Claude Duet",
@@ -305,7 +310,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-12",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "título vago, sin contenido concreto"
  },
  {
   "titulo": "Keep exploring. Keep discovering. Keep thinking.",
@@ -314,9 +320,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-12",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "eslogan sin contenido"
  },
  {
   "titulo": "Giving defenders the advantage in the AI transition",
@@ -325,9 +332,10 @@
   "fuente": "Claude — artículos",
   "fuente_id": "claude-art-culos",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-12",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "visión de Anthropic sobre defensa en IA"
  },
  {
   "titulo": "2.1.346",
@@ -336,9 +344,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-12",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "versión sin notas de cambios"
  },
  {
   "titulo": "OpenAI lanza GPT-6.3 Astra: ahora ve y edita videos",
@@ -347,9 +356,10 @@
   "fuente": "Benjamín Cordero",
   "fuente_id": "benjam-n-cordero",
   "idioma": "es",
-  "cat": "multimedia",
+  "cat": "modelos",
   "dia": "2026-12-12",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "repetición de GPT-6.3 Astra"
  },
  {
   "titulo": "¿Sabías que los modelos de Claude te pueden sabotear? Se niegan a hacer cierto trabajo: por ejemplo",
@@ -360,7 +370,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-12",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "clickbait sin datos"
  },
  {
   "titulo": "Resumen IA de la mañana – 12 de diciembre de 2026",
@@ -371,7 +382,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-12",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen genérico sin contenido concreto"
  },
  {
   "titulo": "Nvidia tiene un problema con el contrabando de chips en China. Huang tiene una solución radical: no venderlos",
