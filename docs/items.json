@@ -1,5 +1,71 @@
 [
  {
+  "titulo": "Taiwán crece como China en los 80 gracias a la IA. La pregunta es cuánto durará",
+  "url": "https://www.xataka.com/empresas-y-economia/taiwan-crece-como-china-80-gracias-a-ia-pregunta-cuanto-durara",
+  "fecha": "2026-12-13T12:00:00+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-13",
+  "interes": "?"
+ },
+ {
+  "titulo": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+  "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+  "fecha": "2026-12-12T23:54:53+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-13",
+  "interes": "?"
+ },
+ {
+  "titulo": "datasette-auth-atproto 0.1",
+  "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+  "fecha": "2026-12-12T23:35:39+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-13",
+  "interes": "?"
+ },
+ {
+  "titulo": "Así está usando la gente GPT-6.3 Astra (43 casos reales)",
+  "url": "https://www.youtube.com/watch?v=pnSNHp6Rh2U",
+  "fecha": "2026-12-13T17:37:47+00:00",
+  "fuente": "Benjamín Cordero",
+  "fuente_id": "benjam-n-cordero",
+  "idioma": "es",
+  "cat": "modelos",
+  "dia": "2026-12-13",
+  "interes": "?"
+ },
+ {
+  "titulo": "Tokenizados #36: Cómo crear tu influencer con IA (sin cámara)",
+  "url": "https://tokenizadospodcast.com/podcast/tokenizados-36.mp3",
+  "fecha": "2026-12-12T23:14:37+00:00",
+  "fuente": "Tokenizados (pódcast)",
+  "fuente_id": "tokenizados-p-dcast",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-13",
+  "interes": "?"
+ },
+ {
+  "titulo": "Resumen IA de la mañana – 13 de diciembre de 2026",
+  "url": "https://rss.com/podcasts/resumen-ia-de-la-manana/3412776",
+  "fecha": "2026-12-13T14:04:07+00:00",
+  "fuente": "Resumen IA de la mañana",
+  "fuente_id": "resumen-ia-de-la-ma-ana",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-13",
+  "interes": "?"
+ },
+ {
   "titulo": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
   "fecha": "2026-12-11T23:52:35+00:00",
