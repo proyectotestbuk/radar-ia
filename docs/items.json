@@ -182,9 +182,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-12-13",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Análisis macroeconómico de Taiwán, sin relevancia técnica"
  },
  {
   "titulo": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -193,9 +194,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-13",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Datasette: herramienta de datos útil para un DBA, aunque no es IA"
  },
  {
   "titulo": "datasette-auth-atproto 0.1",
@@ -204,9 +206,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-13",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Versión 0.1 de plugin, sin cambios relevantes"
  },
  {
   "titulo": "Así está usando la gente GPT-6.3 Astra (43 casos reales)",
@@ -217,7 +220,8 @@
   "idioma": "es",
   "cat": "modelos",
   "dia": "2026-12-13",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Casos anecdóticos de un modelo comercial, sin datos de evaluación"
  },
  {
   "titulo": "Tokenizados #36: Cómo crear tu influencer con IA (sin cámara)",
@@ -226,9 +230,10 @@
   "fuente": "Tokenizados (pódcast)",
   "fuente_id": "tokenizados-p-dcast",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "multimedia",
   "dia": "2026-12-13",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Clickbait sobre influencers con IA, sin utilidad práctica"
  },
  {
   "titulo": "Resumen IA de la mañana – 13 de diciembre de 2026",
@@ -239,7 +244,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-13",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Resumen genérico sin contenido propio"
  },
  {
   "titulo": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
