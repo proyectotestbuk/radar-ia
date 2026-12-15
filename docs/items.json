@@ -8,7 +8,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "polémica y opinión sin datos"
  },
  {
   "titulo": "China se está quedando con el vídeo con IA. Y ni el enfado de Hollywood lo ha podido frenar",
@@ -19,7 +20,8 @@
   "idioma": "es",
   "cat": "multimedia",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "noticia de otro país sin efecto aquí"
  },
  {
   "titulo": "Si se cae WhatsApp no se cae tu Instinct: estas son todas las maneras en las que puedes seguir utilizando el agente",
@@ -30,7 +32,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular confuso sin detalle técnico"
  },
  {
   "titulo": "Dario Amodei, CEO de Anthropic, confirma que ninguno de sus modelos presenta un riesgo excesivo como para no lanzarlo al mercado",
@@ -41,7 +44,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "declaración de Anthropic, contexto sin acción"
  },
  {
   "titulo": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -52,7 +56,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "herramienta útil para que agentes verifiquen su trabajo"
  },
  {
   "titulo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -61,9 +66,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "multimedia",
+  "cat": "modelos",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sin datos verificables"
  },
  {
   "titulo": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
@@ -72,9 +78,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "desarrollo",
+  "cat": "agentes",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "técnica de inferencia, contexto útil"
  },
  {
   "titulo": "Introducing widgets on Android",
@@ -83,9 +90,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "widget móvil de consumo, sin efecto aquí"
  },
  {
   "titulo": "Introducing widgets on iOS",
@@ -94,9 +102,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "widget móvil de consumo, sin efecto aquí"
  },
  {
   "titulo": "Running an Alaskan fishing business with AI",
@@ -105,9 +114,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "caso de negocio ajeno, sin utilidad técnica"
  },
  {
   "titulo": "nadie quiere tus apps hechas con IA...",
@@ -118,7 +128,8 @@
   "idioma": "es",
   "cat": "desarrollo",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión genérica sin datos"
  },
  {
   "titulo": "OpenAI lanza Skydive: computer use en esteroides",
@@ -129,7 +140,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "anuncio sin detalles, competencia en computer use"
  },
  {
   "titulo": "Las empresas usan la IA poco y mal… o mucho y fatal",
@@ -138,9 +150,10 @@
   "fuente": "MoureDev",
   "fuente_id": "mouredev",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sin datos sobre empresas"
  },
  {
   "titulo": "Resumen IA de la mañana – 14 de diciembre de 2026",
@@ -151,7 +164,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen genérico de titulares ya cubiertos"
  },
  {
   "titulo": "Engineers... Don't Get EXPLOITED: My Post Quantum Cryptography Guide",
@@ -160,9 +174,10 @@
   "fuente": "IndyDevDan",
   "fuente_id": "indydevdan",
   "idioma": "en",
-  "cat": "formacion",
+  "cat": "otros",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "no es IA, criptografía poscuántica"
  },
  {
   "titulo": "How to Run Coding Agents Across a Whole Team",
@@ -171,9 +186,10 @@
   "fuente": "Cole Medin",
   "fuente_id": "cole-medin",
   "idioma": "en",
-  "cat": "agentes",
+  "cat": "desarrollo",
   "dia": "2026-12-14",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "guía práctica para agentes de código en equipo"
  },
  {
   "titulo": "Taiwán crece como China en los 80 gracias a la IA. La pregunta es cuánto durará",

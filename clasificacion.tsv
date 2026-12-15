@@ -4904,3 +4904,19 @@ https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/	datos	nada	Versió
 https://www.youtube.com/watch?v=pnSNHp6Rh2U	modelos	nada	Casos anecdóticos de un modelo comercial, sin datos de evaluación
 https://tokenizadospodcast.com/podcast/tokenizados-36.mp3	multimedia	nada	Clickbait sobre influencers con IA, sin utilidad práctica
 https://rss.com/podcasts/resumen-ia-de-la-manana/3412776	otros	nada	Resumen genérico sin contenido propio
+https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei	otros	nada	polémica y opinión sin datos
+https://www.xataka.com/robotica-e-ia/china-se-esta-quedando-video-ia-enfado-hollywood-ha-podido-frenar	multimedia	nada	noticia de otro país sin efecto aquí
+https://www.xataka.com/robotica-e-ia/se-cae-whatsapp-no-se-cae-tu-instinct-estas-todas-maneras-que-puedes-seguir-utilizando-agente	agentes	nada	titular confuso sin detalle técnico
+https://www.xataka.com/robotica-e-ia/dario-amodei-ceo-anthropic-confirma-que-ninguno-sus-modelos-presenta-riesgo-excesivo-como-para-no-lanzarlo-al-mercado	claude	medio	declaración de Anthropic, contexto sin acción
+https://simonwillison.net/2026/Dec/13/shot-scraper-video/	agentes	medio	herramienta útil para que agentes verifiquen su trabajo
+https://simonwillison.net/2026/Dec/13/astra-is-a-beast/	modelos	nada	opinión sin datos verificables
+https://huggingface.co/blog/ibm-research/programmatic-inference	agentes	medio	técnica de inferencia, contexto útil
+https://www.youtube.com/watch?v=_T-8fcJO9K8	claude	nada	widget móvil de consumo, sin efecto aquí
+https://www.youtube.com/watch?v=Vyf_xvsn4Os	claude	nada	widget móvil de consumo, sin efecto aquí
+https://www.youtube.com/watch?v=Z8ZEPCJ1wMk	negocio	nada	caso de negocio ajeno, sin utilidad técnica
+https://www.youtube.com/watch?v=_UM9-T4yh1Y	desarrollo	nada	opinión genérica sin datos
+https://www.youtube.com/watch?v=UOQBHC4FTKg	agentes	medio	anuncio sin detalles, competencia en computer use
+https://www.youtube.com/shorts/DTyHw2GivLI	negocio	nada	opinión sin datos sobre empresas
+https://rss.com/podcasts/resumen-ia-de-la-manana/3416337	otros	nada	resumen genérico de titulares ya cubiertos
+https://www.youtube.com/watch?v=rOdwPZjrRAQ	otros	nada	no es IA, criptografía poscuántica
+https://www.youtube.com/shorts/X0dchaShHMQ	desarrollo	alto	guía práctica para agentes de código en equipo
