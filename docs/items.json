@@ -8,7 +8,8 @@
   "idioma": "es",
   "cat": "negocio",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Rumor de hardware sin impacto práctico"
  },
  {
   "titulo": "Nvidia cierra el grifo de chips de IA a China, incluso para aquellos que cumplen con las normas de exportación de EEUU",
@@ -19,7 +20,8 @@
   "idioma": "es",
   "cat": "negocio",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Restricción comercial de chips, sin efecto aquí"
  },
  {
   "titulo": "Parece magia, pero es ChatGPT: Skydive deja controlar el ordenador con la voz. Así lo he probado en España",
@@ -28,9 +30,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "multimedia",
+  "cat": "agentes",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Control del ordenador por voz, tendencia de agentes"
  },
  {
   "titulo": "Google lanza Gemini Agent para competir con Muse: un asistente gratuito que gestiona tu correo, tu agenda y tus compras",
@@ -41,7 +44,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Asistente agente de Google, contexto de mercado"
  },
  {
   "titulo": "Skydive de OpenAI es la demo de IA más impresionante del año. También es una de las más caras de usar",
@@ -50,9 +54,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "negocio",
+  "cat": "agentes",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Demo cara, sin guía práctica"
  },
  {
   "titulo": "El Mac sigue siendo de Apple. Quien decide qué haces con él, cada vez menos",
@@ -61,9 +66,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "desarrollo",
+  "cat": "otros",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Opinión sobre Apple, sin datos"
  },
  {
   "titulo": "Si te ha aparecido un peluche en WhatsApp, es Muse: qué hace este asistente de Meta y cómo desconectarlo",
@@ -72,9 +78,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "desarrollo",
+  "cat": "otros",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Gadget de consumo de Meta"
  },
  {
   "titulo": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -83,9 +90,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "agentes",
+  "cat": "desarrollo",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Sandbox de ejecución de código para agentes"
  },
  {
   "titulo": "datasette-secrets 0.3a1",
@@ -94,9 +102,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Versión alfa de plugin menor"
  },
  {
   "titulo": "Ask HN: How do I stop getting dumber",
@@ -107,7 +116,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Pregunta de foro sin respuesta útil"
  },
  {
   "titulo": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
@@ -116,9 +126,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Refactorizar tablas en Datasette, stack ajeno"
  },
  {
   "titulo": "Quoting Sarah Drasner",
@@ -129,7 +140,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Cita suelta sin contenido técnico"
  },
  {
   "titulo": "sqlite-utils 4.4",
@@ -140,7 +152,8 @@
   "idioma": "en",
   "cat": "datos",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Versión menor de herramienta SQLite"
  },
  {
   "titulo": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
@@ -151,7 +164,8 @@
   "idioma": "en",
   "cat": "modelos",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Modelo tabular de nicho, sin uso directo"
  },
  {
   "titulo": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -160,9 +174,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "claude",
+  "cat": "otros",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Robótica, fuera de sus proyectos"
  },
  {
   "titulo": "Building Robust and Domain-Adapted Tabular Foundation Models",
@@ -173,7 +188,8 @@
   "idioma": "en",
   "cat": "modelos",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Investigación tabular general, sin aplicación clara"
  },
  {
   "titulo": "Introducing Diffusers.js: local image, video and music generation in your browser",
@@ -184,7 +200,8 @@
   "idioma": "en",
   "cat": "multimedia",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Generación local en navegador, útil para AI Series"
  },
  {
   "titulo": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
@@ -195,7 +212,8 @@
   "idioma": "en",
   "cat": "multimedia",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "Modelos TTS abiertos y ligeros para Diky"
  },
  {
   "titulo": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
@@ -206,7 +224,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Evaluación de agentes, útil para sus pruebas"
  },
  {
   "titulo": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
@@ -217,7 +236,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Repite el tema de Skydive"
  },
  {
   "titulo": "Hill climbing with Claude Code",
@@ -228,7 +248,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Técnica con Claude Code, sin detalle en titular"
  },
  {
   "titulo": "Boris Acket: Instruments in Everything",
@@ -237,9 +258,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Título ambiguo sin relación clara"
  },
  {
   "titulo": "How Harvey counts on Claude to reason like a lawyer",
@@ -250,7 +272,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Caso de uso legal de Claude, útil para Testbuk"
  },
  {
   "titulo": "Introducing the reseller program for the Claude Partner Network",
@@ -261,7 +284,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Programa de revendedores, sin efecto para él"
  },
  {
   "titulo": "Make your own phone widgets with Claude",
@@ -272,7 +296,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Funcionalidad de Claude para móvil"
  },
  {
   "titulo": "Introducing a model router for Claude Enterprise",
@@ -283,7 +308,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Router de modelos en Claude Enterprise"
  },
  {
   "titulo": "Don't let infrastructure slow down your agent build",
@@ -292,9 +318,10 @@
   "fuente": "Claude — artículos",
   "fuente_id": "claude-art-culos",
   "idioma": "en",
-  "cat": "agentes",
+  "cat": "claude",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Eslogan sin contenido concreto"
  },
  {
   "titulo": "2.1.348",
@@ -303,9 +330,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Solo número de versión sin cambios"
  },
  {
   "titulo": "2.1.347",
@@ -314,9 +342,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Solo número de versión sin cambios"
  },
  {
   "titulo": "Policy principles for embedding independent evaluators in frontier AI companies",
@@ -325,9 +354,10 @@
   "fuente": "Anthropic — noticias",
   "fuente_id": "anthropic-noticias",
   "idioma": "en",
-  "cat": "datos",
+  "cat": "publico",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Políticas de evaluadores externos, contexto AI Act"
  },
  {
   "titulo": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
@@ -338,7 +368,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Geopolítica y uso indebido, sin acción para él"
  },
  {
   "titulo": "La IA No Está Reemplazando Programadores. Es Peor",
@@ -349,7 +380,8 @@
   "idioma": "es",
   "cat": "desarrollo",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Opinión sin datos"
  },
  {
   "titulo": "Astra 6.3 es el rey DEFINITIVO del 3D",
@@ -360,7 +392,8 @@
   "idioma": "es",
   "cat": "multimedia",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Clickbait sobre 3D"
  },
  {
   "titulo": "¡Este modelo de IA lee tu mente!",
@@ -369,9 +402,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "modelos",
+  "cat": "otros",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Clickbait sin sustancia"
  },
  {
   "titulo": "🚨 Medio millón de tarjetas bancarias potencialmente expuestas en España. Y hemos tardado DOS SEMANA",
@@ -380,9 +414,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "publico",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Brecha de tarjetas en España, contexto RGPD"
  },
  {
   "titulo": "¡ChatGPT SkyDive es SALVAJE!",
@@ -391,9 +426,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "modelos",
+  "cat": "agentes",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Clickbait sobre demo de OpenAI"
  },
  {
   "titulo": "¿Delegas todo en la IA? Cuidado con esto",
@@ -404,7 +440,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Opinión sin datos"
  },
  {
   "titulo": "#109 Persona del año, becario del mes y gráficas de alquiler",
@@ -415,7 +452,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Pódcast de actualidad sin contenido concreto"
  },
  {
   "titulo": "Reinventarse con IA después de 27 años en la misma empresa",
@@ -426,7 +464,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Experiencia personal, sin utilidad técnica"
  },
  {
   "titulo": "Resumen IA de la mañana – 15 de diciembre de 2026",
@@ -437,7 +476,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Resumen genérico de noticias"
  },
  {
   "titulo": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
@@ -448,7 +488,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Fallos de agentes en producción, útil si es práctico"
  },
  {
   "titulo": "How much would my daily token usage cost in cloud APIs vs running it locally? #ASUS #ProArtP16",
@@ -457,9 +498,10 @@
   "fuente": "Cole Medin",
   "fuente_id": "cole-medin",
   "idioma": "en",
-  "cat": "desarrollo",
+  "cat": "local",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "Coste de API frente a local, para su hardware"
  },
  {
   "titulo": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
