@@ -1,5 +1,148 @@
 [
  {
+  "titulo": "Rompí una factura en 112 trozos y GPT-6.3 Astra ha recuperado la mayoría de sus datos a partir de siete imágenes",
+  "url": "https://www.xataka.com/robotica-e-ia/rompi-factura-112-trozos-gpt-6-3-astra-ha-recuperado-mayoria-sus-datos-a-partir-siete-imagenes",
+  "fecha": "2026-12-16T13:16:00+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "modelos",
+  "dia": "2026-12-16",
+  "interes": "?"
+ },
+ {
+  "titulo": "ChatGPT reserva Skydive para quienes más pagan: Google ya ofrece gratis su alternativa en Gemini",
+  "url": "https://www.xataka.com/robotica-e-ia/chatgpt-reserva-skydive-para-quienes-pagan-google-ofrece-gratis-su-alternativa-gemini",
+  "fecha": "2026-12-16T10:30:00+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "modelos",
+  "dia": "2026-12-16",
+  "interes": "?"
+ },
+ {
+  "titulo": "Rusia ha encontrado una forma de conseguir soldados sin anunciar puestos de soldado: ofrecer trabajo de fontanero con un sueldo de 2.500 euros mensuales",
+  "url": "https://www.xataka.com/robotica-e-ia/rusia-ha-encontrado-forma-conseguir-soldados-anunciar-puestos-soldado-ofrecer-trabajo-fontanero-sueldo-2-500-euros-mensuales",
+  "fecha": "2026-12-16T10:13:22+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-16",
+  "interes": "?"
+ },
+ {
+  "titulo": "Project Vellum: así planeaba Meta comprar y destruir millones de libros para entrenar su IA",
+  "url": "https://www.xataka.com/robotica-e-ia/project-vellum-asi-planeaba-meta-comprar-destruir-millones-libros-para-entrenar-su-ia",
+  "fecha": "2026-12-16T07:31:55+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "negocio",
+  "dia": "2026-12-16",
+  "interes": "?"
+ },
+ {
+  "titulo": "datasette 1.0a49",
+  "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+  "fecha": "2026-12-16T05:30:37+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-16",
+  "interes": "?"
+ },
+ {
+  "titulo": "datasette-agent-sandbox-sprites 0.1a0",
+  "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+  "fecha": "2026-12-15T22:58:14+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "agentes",
+  "dia": "2026-12-16",
+  "interes": "?"
+ },
+ {
+  "titulo": "datasette-agent-sandbox 0.1a0",
+  "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+  "fecha": "2026-12-15T22:50:58+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "agentes",
+  "dia": "2026-12-16",
+  "interes": "?"
+ },
+ {
+  "titulo": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "fecha": "2026-12-16T00:00:00+00:00",
+  "fuente": "Hugging Face — Blog",
+  "fuente_id": "hugging-face-blog",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-16",
+  "interes": "?"
+ },
+ {
+  "titulo": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+  "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+  "fecha": "2026-12-16T05:10:37+00:00",
+  "fuente": "Latent Space",
+  "fuente_id": "latent-space",
+  "idioma": "en",
+  "cat": "modelos",
+  "dia": "2026-12-16",
+  "interes": "?"
+ },
+ {
+  "titulo": "Making Claude Science easier to use and share",
+  "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+  "fecha": "2026-12-15T18:57:21+00:00",
+  "fuente": "Claude — artículos",
+  "fuente_id": "claude-art-culos",
+  "idioma": "en",
+  "cat": "claude",
+  "dia": "2026-12-16",
+  "interes": "?"
+ },
+ {
+  "titulo": "Bringing Salesforce into Claude",
+  "url": "https://claude.com/resources/articles/salesforce-in-claude",
+  "fecha": "2026-12-15T16:59:18+00:00",
+  "fuente": "Claude — artículos",
+  "fuente_id": "claude-art-culos",
+  "idioma": "en",
+  "cat": "claude",
+  "dia": "2026-12-16",
+  "interes": "?"
+ },
+ {
+  "titulo": "Resumen IA de la mañana – 16 de diciembre de 2026",
+  "url": "https://rss.com/podcasts/resumen-ia-de-la-manana/3428577",
+  "fecha": "2026-12-16T14:07:44+00:00",
+  "fuente": "Resumen IA de la mañana",
+  "fuente_id": "resumen-ia-de-la-ma-ana",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-16",
+  "interes": "?"
+ },
+ {
+  "titulo": "You NEED to Stop Using One LLM for All Your AI Coding",
+  "url": "https://www.youtube.com/shorts/iUk8zzzqHkU",
+  "fecha": "2026-12-16T14:56:28+00:00",
+  "fuente": "Cole Medin",
+  "fuente_id": "cole-medin",
+  "idioma": "en",
+  "cat": "desarrollo",
+  "dia": "2026-12-16",
+  "interes": "?"
+ },
+ {
   "titulo": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
   "url": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
   "fecha": "2026-12-15T21:02:00+00:00",
