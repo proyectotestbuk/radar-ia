@@ -4962,3 +4962,16 @@ https://pochocosta.com/podcast/reinventarse-con-ia-despues-de-27-anos-en-la-mism
 https://rss.com/podcasts/resumen-ia-de-la-manana/3424401	otros	nada	Resumen genérico de noticias
 https://www.youtube.com/watch?v=doT2Ngir3KA	agentes	medio	Fallos de agentes en producción, útil si es práctico
 https://www.youtube.com/shorts/hPB0bepJ-pg	local	alto	Coste de API frente a local, para su hardware
+https://www.xataka.com/robotica-e-ia/rompi-factura-112-trozos-gpt-6-3-astra-ha-recuperado-mayoria-sus-datos-a-partir-siete-imagenes	modelos	nada	clickbait sobre demo, sin datos útiles
+https://www.xataka.com/robotica-e-ia/chatgpt-reserva-skydive-para-quienes-pagan-google-ofrece-gratis-su-alternativa-gemini	otros	nada	competencia de producto, sin efecto aquí
+https://www.xataka.com/robotica-e-ia/rusia-ha-encontrado-forma-conseguir-soldados-anunciar-puestos-soldado-ofrecer-trabajo-fontanero-sueldo-2-500-euros-mensuales	otros	nada	noticia de otro país sin relevancia
+https://www.xataka.com/robotica-e-ia/project-vellum-asi-planeaba-meta-comprar-destruir-millones-libros-para-entrenar-su-ia	otros	nada	polémica de copyright sin utilidad práctica
+https://simonwillison.net/2026/Dec/16/datasette/	datos	nada	versión alfa menor sin cambios relevantes
+https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/	agentes	medio	plugin alfa de sandbox para agentes
+https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/	agentes	medio	sandbox para agentes, aún en alfa
+https://huggingface.co/blog/tokenizers-v1-release	desarrollo	medio	biblioteca de tokenización estable, contexto útil
+https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/	modelos	nada	hype sobre demo, repite titular anterior
+https://claude.com/resources/articles/claude-science-easier-to-use-and-share	claude	medio	novedad de Claude, aplicación limitada
+https://claude.com/resources/articles/salesforce-in-claude	claude	medio	conector nuevo de Claude, útil si usan Salesforce
+https://rss.com/podcasts/resumen-ia-de-la-manana/3428577	otros	nada	resumen agregado, no es una noticia
+https://www.youtube.com/shorts/iUk8zzzqHkU	desarrollo	medio	consejo práctico de programación con IA

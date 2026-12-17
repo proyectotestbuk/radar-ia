@@ -8,7 +8,8 @@
   "idioma": "es",
   "cat": "modelos",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "clickbait sobre demo, sin datos útiles"
  },
  {
   "titulo": "ChatGPT reserva Skydive para quienes más pagan: Google ya ofrece gratis su alternativa en Gemini",
@@ -17,9 +18,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "modelos",
+  "cat": "otros",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "competencia de producto, sin efecto aquí"
  },
  {
   "titulo": "Rusia ha encontrado una forma de conseguir soldados sin anunciar puestos de soldado: ofrecer trabajo de fontanero con un sueldo de 2.500 euros mensuales",
@@ -30,7 +32,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "noticia de otro país sin relevancia"
  },
  {
   "titulo": "Project Vellum: así planeaba Meta comprar y destruir millones de libros para entrenar su IA",
@@ -39,9 +42,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "negocio",
+  "cat": "otros",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "polémica de copyright sin utilidad práctica"
  },
  {
   "titulo": "datasette 1.0a49",
@@ -50,9 +54,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "versión alfa menor sin cambios relevantes"
  },
  {
   "titulo": "datasette-agent-sandbox-sprites 0.1a0",
@@ -63,7 +68,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "plugin alfa de sandbox para agentes"
  },
  {
   "titulo": "datasette-agent-sandbox 0.1a0",
@@ -74,7 +80,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "sandbox para agentes, aún en alfa"
  },
  {
   "titulo": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
@@ -83,9 +90,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "biblioteca de tokenización estable, contexto útil"
  },
  {
   "titulo": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
@@ -96,7 +104,8 @@
   "idioma": "en",
   "cat": "modelos",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "hype sobre demo, repite titular anterior"
  },
  {
   "titulo": "Making Claude Science easier to use and share",
@@ -107,7 +116,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "novedad de Claude, aplicación limitada"
  },
  {
   "titulo": "Bringing Salesforce into Claude",
@@ -118,7 +128,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "conector nuevo de Claude, útil si usan Salesforce"
  },
  {
   "titulo": "Resumen IA de la mañana – 16 de diciembre de 2026",
@@ -129,7 +140,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen agregado, no es una noticia"
  },
  {
   "titulo": "You NEED to Stop Using One LLM for All Your AI Coding",
@@ -140,7 +152,8 @@
   "idioma": "en",
   "cat": "desarrollo",
   "dia": "2026-12-16",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "consejo práctico de programación con IA"
  },
  {
   "titulo": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
