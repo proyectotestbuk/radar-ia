@@ -8,7 +8,8 @@
   "idioma": "es",
   "cat": "multimedia",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "gadget de consumo, sin efecto aquí"
  },
  {
   "titulo": "La UE advierte de más ciberataques con IA en Navidad: \"Los agentes de IA no se toman vacaciones\"",
@@ -17,9 +18,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "agentes",
+  "cat": "publico",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "aviso UE sobre ciberataques, contexto sector público"
  },
  {
   "titulo": "La NASA y los departamentos de Justicia y de Energía de EEUU, nuevas víctimas de ciberataques asistidos con IA",
@@ -30,7 +32,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "ciberataques en EEUU, sin efecto aquí"
  },
  {
   "titulo": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”",
@@ -41,7 +44,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sin datos, polémica"
  },
  {
   "titulo": "Cuatro fiscales demandan a OpenAI, Google y Meta porque sospechan que desarrollan modelos de IA inseguros capaces de coordinar ciberataques",
@@ -50,9 +54,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "modelos",
+  "cat": "negocio",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "demandas en EEUU, polémica legal"
  },
  {
   "titulo": "Datasette Enrichments (Datasette Advent Day 16)",
@@ -61,9 +66,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Datasette con enriquecimientos, útil para datos"
  },
  {
   "titulo": "xkcd 3338: Internet Friends",
@@ -74,7 +80,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "meme"
  },
  {
   "titulo": "California Brown Pelican",
@@ -85,7 +92,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "título sin contenido útil"
  },
  {
   "titulo": "Hugging Face Memo Series",
@@ -96,7 +104,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "título sin contenido identificable"
  },
  {
   "titulo": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
@@ -107,7 +116,8 @@
   "idioma": "en",
   "cat": "modelos",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "modelo comercial sin datos útiles"
  },
  {
   "titulo": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
@@ -118,7 +128,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "hardware para biología, sin uso aquí"
  },
  {
   "titulo": "What could AI help us discover?",
@@ -127,9 +138,10 @@
   "fuente": "Anthropic (YouTube)",
   "fuente_id": "anthropic-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "charla genérica sin detalle técnico"
  },
  {
   "titulo": "Migrating the Messages API from Python to Rust",
@@ -138,9 +150,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "desarrollo",
+  "cat": "claude",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "migración interna de API, sin uso práctico"
  },
  {
   "titulo": "A day with Claude Duet",
@@ -151,7 +164,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "vídeo promocional sin detalle"
  },
  {
   "titulo": "How the Claude Code team uses Artifacts",
@@ -162,7 +176,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "uso interno de Artifacts en Claude Code"
  },
  {
   "titulo": "Advancing Claude for Microsoft 365",
@@ -173,7 +188,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "integración de Claude con Microsoft 365"
  },
  {
   "titulo": "Let users sign up and connect to your plugin with their Claude account",
@@ -184,7 +200,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "autenticación de plugins con cuenta Claude"
  },
  {
   "titulo": "2.1.351",
@@ -193,9 +210,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "nueva versión de Claude Code, sin notas"
  },
  {
   "titulo": "2.1.350",
@@ -204,9 +222,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "versión intermedia sin cambios relevantes"
  },
  {
   "titulo": "2.1.349",
@@ -215,9 +234,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "versión anterior, sin cambios relevantes"
  },
  {
   "titulo": "Rethinking Claude Code best practices",
@@ -228,7 +248,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "buenas prácticas técnicas de Claude Code"
  },
  {
   "titulo": "Advancing the Model Hardware Standard with Arm",
@@ -237,9 +258,10 @@
   "fuente": "Anthropic — noticias",
   "fuente_id": "anthropic-noticias",
   "idioma": "en",
-  "cat": "modelos",
+  "cat": "claude",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "alianza de hardware corporativa, sin efecto"
  },
  {
   "titulo": "Skydive y GPT-6.3 ASTRA son increíbles: Lo confirma el caballo de Dario Amodei",
@@ -248,9 +270,10 @@
   "fuente": "monos estocásticos",
   "fuente_id": "monos-estoc-sticos",
   "idioma": "es",
-  "cat": "modelos",
+  "cat": "otros",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "rumor y clickbait"
  },
  {
   "titulo": "El futuro de la IA está en buenas manos",
@@ -261,7 +284,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión vaga sin datos"
  },
  {
   "titulo": "Claude Code: 10 trucos para programar mejor",
@@ -272,7 +296,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "trucos de Claude Code, probablemente básicos"
  },
  {
   "titulo": "La ciberseguridad tiene más futuro que nunca con la IA",
@@ -283,7 +308,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sin datos, clickbait"
  },
  {
   "titulo": "If We Can Code \"100x\" Faster With AI, Why Don’t We Ship 100x Faster?",
@@ -294,7 +320,8 @@
   "idioma": "en",
   "cat": "desarrollo",
   "dia": "2026-12-17",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sin datos"
  },
  {
   "titulo": "Rompí una factura en 112 trozos y GPT-6.3 Astra ha recuperado la mayoría de sus datos a partir de siete imágenes",
