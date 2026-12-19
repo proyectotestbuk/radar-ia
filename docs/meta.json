@@ -182,7 +182,7 @@
   "claude-blog-t-cnico": "claude-blog-t-cnico.png",
   "anthropic-ingenier-a": "anthropic-ingenier-a.png",
   "anthropic-noticias": "anthropic-noticias.png",
-  "monos-estoc-sticos": "monos-estoc-sticos.png",
+  "monos-estoc-sticos": "",
   "mordiendo-bytes": "mordiendo-bytes.png",
   "alpaca-tech": "alpaca-tech.png",
   "el-rinc-n-de-isma": "el-rinc-n-de-isma.png",
@@ -249,5 +249,5 @@
  },
  "repo": "proyectotestbuk/radar-ia",
  "corte": "2026-07-01",
- "sello": "18/12/2026 a las 12:52"
+ "sello": "19/12/2026 a las 12:24"
 }
