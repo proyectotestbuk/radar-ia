@@ -6,9 +6,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "desarrollo",
+  "cat": "otros",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Truco arriesgado y sin utilidad práctica"
  },
  {
   "titulo": "Claude ya puede escribir por ti en casi cualquier app o web: basta con mantener pulsada una tecla y hablar",
@@ -19,7 +20,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Dictado por voz en cualquier app de Claude"
  },
  {
   "titulo": "Washington quiere convertir la IA en un nuevo Proyecto Manhattan. Su primer gran obstáculo son las personas que la están creando",
@@ -30,7 +32,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Política estadounidense sobre IA, sin efecto aquí"
  },
  {
   "titulo": "Han elegido a la IA como el gran avance científico de 2026. El motivo es que en 48 días han puesto patas arriba las matemáticas",
@@ -39,9 +42,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "modelos",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Hype sobre matemáticas, sin datos concretos"
  },
  {
   "titulo": "El dueño de Parquesur tiene una idea: rastrear lo que llevas puesto con IA para subir su alquiler y sus ventas",
@@ -52,7 +56,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Polémica de rastreo en tienda, sin interés"
  },
  {
   "titulo": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta: los NemoChonks quieren hacer más con menos",
@@ -63,7 +68,8 @@
   "idioma": "es",
   "cat": "modelos",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Mistral y NVIDIA en modelos abiertos"
  },
  {
   "titulo": "Moderna se dispara en bolsa tras dar otro paso hacia una vacuna ARNm capaz de curar el cáncer de vejiga",
@@ -72,9 +78,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Bolsa y vacunas, no es IA"
  },
  {
   "titulo": "Poner guapo el móvil es tan fácil como pedírselo a Claude: así puede hacer cualquier widget en iPhone o Android",
@@ -85,7 +92,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Widgets de móvil, gadget de consumo"
  },
  {
   "titulo": "“Nos pasábamos días procesando información”: dos de cada tres grupos de hackers entrevistados por NYT ya usan IA para atacar",
@@ -96,7 +104,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Contexto sobre ciberataques con IA"
  },
  {
   "titulo": "Quoting Hang Xu",
@@ -107,7 +116,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Cita sin contenido útil en el titular"
  },
  {
   "titulo": "llm-openai-via-codex 0.1a1",
@@ -116,9 +126,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "claude",
+  "cat": "agentes",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Versión alfa de plugin para Codex"
  },
  {
   "titulo": "Quoting Gilad Edelman",
@@ -129,7 +140,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Cita sin contexto suficiente"
  },
  {
   "titulo": "UK mountains in the Grand Canyon",
@@ -140,7 +152,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Montañas británicas, sin relación con IA"
  },
  {
   "titulo": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
@@ -151,7 +164,8 @@
   "idioma": "en",
   "cat": "datos",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Datasette con documentos colaborativos en markdown"
  },
  {
   "titulo": "datasette-enrichments-re2 0.2a0",
@@ -160,9 +174,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Versión alfa de plugin menor"
  },
  {
   "titulo": "re2-pyodide v1.1.20261208",
@@ -171,9 +186,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Versión de librería sin cambios relevantes"
  },
  {
   "titulo": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -182,9 +198,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "negocio",
+  "cat": "multimedia",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "STT en árabe, útil para Diky"
  },
  {
   "titulo": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -195,7 +212,8 @@
   "idioma": "en",
   "cat": "local",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Soporte de VLM en vLLM, útil para inferencia"
  },
  {
   "titulo": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -206,7 +224,8 @@
   "idioma": "en",
   "cat": "modelos",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Versión de Granite, beneficio poco claro"
  },
  {
   "titulo": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
@@ -215,9 +234,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "desarrollo",
+  "cat": "modelos",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Mapa del ecosistema de evaluación de modelos"
  },
  {
   "titulo": "SmolSwarm: learning to collaborate through self-distillation",
@@ -226,9 +246,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "modelos",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Investigación sin aplicación práctica clara"
  },
  {
   "titulo": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
@@ -239,7 +260,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Programa de Claude para hipótesis científicas"
  },
  {
   "titulo": "Top 5 AI Software Development Trends of 2026",
@@ -248,9 +270,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Tendencias genéricas, sin datos"
  },
  {
   "titulo": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
@@ -261,7 +284,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Informe sobre ingeniería de agentes"
  },
  {
   "titulo": "The latest from our biology team",
@@ -270,9 +294,10 @@
   "fuente": "Anthropic (YouTube)",
   "fuente_id": "anthropic-youtube",
   "idioma": "en",
-  "cat": "desarrollo",
+  "cat": "claude",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Investigación en biología, sin interés aquí"
  },
  {
   "titulo": "Introducing Claude Conjectures",
@@ -283,7 +308,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Nuevo producto Claude, contexto general"
  },
  {
   "titulo": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
@@ -292,9 +318,10 @@
   "fuente": "Claude — artículos",
   "fuente_id": "claude-art-culos",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Retención cero de datos, útil para RGPD"
  },
  {
   "titulo": "How to evaluate new models: four best practices from six teams",
@@ -305,7 +332,8 @@
   "idioma": "en",
   "cat": "formacion",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "Guía práctica para evaluar modelos nuevos"
  },
  {
   "titulo": "How T-Mobile uses Claude to reimagine the customer experience",
@@ -316,7 +344,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Caso empresarial de T-Mobile"
  },
  {
   "titulo": "The path to an AI-native SDLC: where and how to start",
@@ -325,9 +354,10 @@
   "fuente": "Claude — artículos",
   "fuente_id": "claude-art-culos",
   "idioma": "en",
-  "cat": "formacion",
+  "cat": "desarrollo",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Enfoque para adoptar IA en desarrollo"
  },
  {
   "titulo": "Talk instead of type with Claude in more apps and languages",
@@ -338,7 +368,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Voz en Claude en más apps e idiomas"
  },
  {
   "titulo": "2.1.352",
@@ -347,9 +378,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Nueva build de Claude Code, revisar cambios"
  },
  {
   "titulo": "Introducing Claude Conjectures",
@@ -360,7 +392,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Repetición del titular de Conjectures"
  },
  {
   "titulo": "Los Agentes de IA Han MUERTO",
@@ -371,7 +404,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Clickbait sobre agentes de IA"
  },
  {
   "titulo": "Así está usando la gente Muse Video 2 de Meta (17 casos reales)",
@@ -382,7 +416,8 @@
   "idioma": "es",
   "cat": "multimedia",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Casos reales de vídeo con IA, útil para AI Series"
  },
  {
   "titulo": "¿Funado por programar con IA? Alva Majo ha contado que utilizó Claude Code para desarrollar su últi",
@@ -391,9 +426,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "otros",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Polémica sobre programar con IA"
  },
  {
   "titulo": "Resumen IA de la mañana – 17 de diciembre de 2026",
@@ -404,7 +440,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Resumen agregado de noticias"
  },
  {
   "titulo": "IA al día · Piratas con IA asaltan la NASA",
@@ -415,7 +452,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-18",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Clickbait sobre piratas e IA"
  },
  {
   "titulo": "He probado el Plaud One y me ha convencido por lo que menos presume: graba, transcribe y resume mejor que ningún asistente de voz",
