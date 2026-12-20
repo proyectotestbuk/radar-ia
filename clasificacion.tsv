@@ -5040,3 +5040,27 @@ https://www.youtube.com/watch?v=lG9ZIWPUf4I	multimedia	medio	Casos reales de ví
 https://www.youtube.com/shorts/AHDoM6KTTio	otros	nada	Polémica sobre programar con IA
 https://rss.com/podcasts/resumen-ia-de-la-manana/3436770	otros	nada	Resumen agregado de noticias
 https://manugijon.com/podcast/piratas-con-ia-asaltan-la-nasa/	otros	nada	Clickbait sobre piratas e IA
+https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia	negocio	nada	polémica y dimisión sin datos técnicos
+https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues	otros	nada	cambio de Google sin impacto técnico claro
+https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5	modelos	nada	lanzamiento de Google sin datos útiles
+https://www.xataka.com/robotica-e-ia/agente-gemini-no-ha-llegado-a-espana-hay-atajo-para-probarlo-te-cuento-como-he-activado	agentes	medio	agente de Gemini con atajo práctico
+https://www.xataka.com/empresas-y-economia/no-frenamos-ia-seres-humanos-quedaran-obsoletos-investigador-anthropic-advierte-futuro-empleo	otros	nada	opinión sobre empleo sin datos
+https://www.xataka.com/robotica-e-ia/callate-cuando-hablo-streamer-trata-a-ia-como-a-empleado-al-borde-despido-se-ha-inventado-rage-prompting	otros	nada	clickbait sobre trato a la IA
+https://simonwillison.net/2026/Dec/18/search-open-data-portals/	datos	medio	importar datos abiertos en Datasette
+https://simonwillison.net/2026/Dec/18/datasette-import-from-url/	datos	nada	plugin alfa, versión menor sin cambios
+https://simonwillison.net/2026/Dec/18/datasette-open-data-search/	datos	medio	búsqueda de datos abiertos, aún alfa
+https://simonwillison.net/2026/Dec/18/ijson-pyodide/	desarrollo	nada	versión menor de librería sin interés
+https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/	datos	nada	plugin alfa inseguro, irrelevante aquí
+https://huggingface.co/blog/qwen4-harness-adapters	modelos	medio	adaptadores LoRA para Qwen en código agéntico
+https://latent.space/p/ainews-gpt-live-1-2/	otros	nada	resumen disperso sin utilidad concreta
+https://latent.space/p/databricks-unity-ontology/	datos	medio	ontología abierta para contexto de datos
+https://latent.space/p/atlassian/	desarrollo	nada	opinión polémica sin datos
+https://www.youtube.com/watch?v=H7RaHot-U7s	claude	medio	caso real de agentes Claude en empresa
+https://claude.com/resources/articles/seven-security-projects-defenders-start-now	claude	medio	proyectos de seguridad defensiva, guía práctica
+https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture	agentes	medio	salvaguardas de agentes en la arquitectura
+https://claude.com/resources/articles/morgan-stanley-works-with-claude	negocio	nada	caso financiero de empresa grande
+https://code.claude.com/docs/en/changelog#2-1-353	claude	medio	nueva versión de Claude Code que usa
+https://www.anthropic.com/news/expanding-safeguards-ai-research	claude	medio	novedades de seguridad de Anthropic, poco detalle
+https://www.youtube.com/watch?v=NwxJMG6nn8I	agentes	alto	riesgo de prompt injection en sus agentes
+https://rss.com/podcasts/resumen-ia-de-la-manana/3444577	otros	nada	resumen genérico sin contenido propio
+https://www.youtube.com/watch?v=y8nmX6CG4CM	otros	nada	opinión genérica sin datos concretos

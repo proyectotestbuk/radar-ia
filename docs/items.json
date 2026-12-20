@@ -6,9 +6,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "modelos",
+  "cat": "negocio",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "polémica y dimisión sin datos técnicos"
  },
  {
   "titulo": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
@@ -19,7 +20,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "cambio de Google sin impacto técnico claro"
  },
  {
   "titulo": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google un sustituto que apunta directamente a Claude Opus 5.5",
@@ -28,9 +30,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "modelos",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "lanzamiento de Google sin datos útiles"
  },
  {
   "titulo": "El agente de Gemini no ha llegado a España, pero hay un atajo para probarlo: te cuento cómo lo he activado",
@@ -41,7 +44,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "agente de Gemini con atajo práctico"
  },
  {
   "titulo": "\"Inempleables\": un investigador de Anthropic alerta del riesgo para el mercado laboral que supone combinar IA y robótica",
@@ -50,9 +54,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "otros",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sobre empleo sin datos"
  },
  {
   "titulo": "\"Cállate cuando hablo\": un streamer trata a la IA como a un empleado al borde del despido y se ha inventado el \"rage prompting\"",
@@ -61,9 +66,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "datos",
+  "cat": "otros",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "clickbait sobre trato a la IA"
  },
  {
   "titulo": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -72,9 +78,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "importar datos abiertos en Datasette"
  },
  {
   "titulo": "datasette-import-from-url 0.1a1",
@@ -83,9 +90,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "plugin alfa, versión menor sin cambios"
  },
  {
   "titulo": "datasette-open-data-search 0.1a0",
@@ -94,9 +102,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "búsqueda de datos abiertos, aún alfa"
  },
  {
   "titulo": "ijson-pyodide 3.6.0.post1",
@@ -105,9 +114,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "versión menor de librería sin interés"
  },
  {
   "titulo": "datasette-unsafe-root-for-all 0.1a0",
@@ -116,9 +126,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "plugin alfa inseguro, irrelevante aquí"
  },
  {
   "titulo": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -127,9 +138,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "agentes",
+  "cat": "modelos",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "adaptadores LoRA para Qwen en código agéntico"
  },
  {
   "titulo": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
@@ -138,9 +150,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "negocio",
+  "cat": "otros",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen disperso sin utilidad concreta"
  },
  {
   "titulo": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
@@ -149,9 +162,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "ontología abierta para contexto de datos"
  },
  {
   "titulo": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
@@ -160,9 +174,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "negocio",
+  "cat": "desarrollo",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión polémica sin datos"
  },
  {
   "titulo": "Running agents across Uber",
@@ -171,9 +186,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "agentes",
+  "cat": "claude",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "caso real de agentes Claude en empresa"
  },
  {
   "titulo": "Seven security projects for defenders to start now",
@@ -182,9 +198,10 @@
   "fuente": "Claude — artículos",
   "fuente_id": "claude-art-culos",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "proyectos de seguridad defensiva, guía práctica"
  },
  {
   "titulo": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
@@ -193,9 +210,10 @@
   "fuente": "Claude — artículos",
   "fuente_id": "claude-art-culos",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "agentes",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "salvaguardas de agentes en la arquitectura"
  },
  {
   "titulo": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
@@ -206,7 +224,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "caso financiero de empresa grande"
  },
  {
   "titulo": "2.1.353",
@@ -215,9 +234,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "nueva versión de Claude Code que usa"
  },
  {
   "titulo": "Expanding our safeguards on AI research",
@@ -226,9 +246,10 @@
   "fuente": "Anthropic — noticias",
   "fuente_id": "anthropic-noticias",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "novedades de seguridad de Anthropic, poco detalle"
  },
  {
   "titulo": "El peligro real del Prompt Injection en Agentes de IA",
@@ -239,7 +260,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "riesgo de prompt injection en sus agentes"
  },
  {
   "titulo": "Resumen IA de la mañana – 18 de diciembre de 2026",
@@ -250,7 +272,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen genérico sin contenido propio"
  },
  {
   "titulo": "What It Actually Takes to Succeed With AI in 2027 (Get Ready Now)",
@@ -261,7 +284,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-19",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión genérica sin datos concretos"
  },
  {
   "titulo": "A día de hoy no se puede quitar el icono de Muse de WhatsApp. Y el truco que circula pone en riesgo tu cuenta",
