@@ -1,5 +1,93 @@
 [
  {
+  "titulo": "Adobe vivía de lo difícil que era usar Photoshop. Su problema es que ahora la IA se lo pone fácil a todo el mundo",
+  "url": "https://www.xataka.com/robotica-e-ia/adobe-vivia-dificil-que-era-usar-photoshop-su-problema-que-ahora-ia-se-pone-facil-a-todo-mundo",
+  "fecha": "2026-12-20T10:01:10+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-20",
+  "interes": "?"
+ },
+ {
+  "titulo": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
+  "url": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro",
+  "fecha": "2026-12-19T15:01:10+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "multimedia",
+  "dia": "2026-12-20",
+  "interes": "?"
+ },
+ {
+  "titulo": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+  "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+  "fecha": "2026-12-19T23:56:01+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-20",
+  "interes": "?"
+ },
+ {
+  "titulo": "Quoting Maciej Cegłowski",
+  "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+  "fecha": "2026-12-19T21:53:24+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-20",
+  "interes": "?"
+ },
+ {
+  "titulo": "Everything new in Claude this month",
+  "url": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+  "fecha": "2026-12-19T21:06:58+00:00",
+  "fuente": "Claude (YouTube)",
+  "fuente_id": "claude-youtube",
+  "idioma": "en",
+  "cat": "claude",
+  "dia": "2026-12-20",
+  "interes": "?"
+ },
+ {
+  "titulo": "Anthropic va a nerfear Claude para todos... menos para ellos. Van a limitar su capacidad para inves",
+  "url": "https://www.youtube.com/shorts/0cEWUld-zhg",
+  "fecha": "2026-12-19T18:03:45+00:00",
+  "fuente": "midudev",
+  "fuente_id": "midudev",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-12-20",
+  "interes": "?"
+ },
+ {
+  "titulo": "Claude Code se ha creado una cuenta él solo",
+  "url": "https://www.youtube.com/watch?v=6LlnlY19ny8",
+  "fecha": "2026-12-19T15:30:25+00:00",
+  "fuente": "midudev",
+  "fuente_id": "midudev",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-12-20",
+  "interes": "?"
+ },
+ {
+  "titulo": "Resumen IA de la mañana – 19 de diciembre de 2026",
+  "url": "https://rss.com/podcasts/resumen-ia-de-la-manana/3446674",
+  "fecha": "2026-12-19T14:05:14+00:00",
+  "fuente": "Resumen IA de la mañana",
+  "fuente_id": "resumen-ia-de-la-ma-ana",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-20",
+  "interes": "?"
+ },
+ {
   "titulo": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
   "url": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
   "fecha": "2026-12-19T08:25:16+00:00",
