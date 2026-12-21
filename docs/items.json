@@ -6,9 +6,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "multimedia",
   "dia": "2026-12-20",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sobre Adobe sin datos"
  },
  {
   "titulo": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
@@ -17,9 +18,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "multimedia",
+  "cat": "otros",
   "dia": "2026-12-20",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "alarmismo sobre desinformación, sin datos"
  },
  {
   "titulo": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -28,9 +30,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-20",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "showcase de Datasette, sin novedad relevante"
  },
  {
   "titulo": "Quoting Maciej Cegłowski",
@@ -41,7 +44,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-20",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "cita sin contexto suficiente"
  },
  {
   "titulo": "Everything new in Claude this month",
@@ -52,7 +56,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-20",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "novedades mensuales de Claude"
  },
  {
   "titulo": "Anthropic va a nerfear Claude para todos... menos para ellos. Van a limitar su capacidad para inves",
@@ -61,9 +66,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "negocio",
   "dia": "2026-12-20",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "rumor sobre limitaciones de Anthropic"
  },
  {
   "titulo": "Claude Code se ha creado una cuenta él solo",
@@ -74,7 +80,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-20",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular sensacionalista sin detalles verificables"
  },
  {
   "titulo": "Resumen IA de la mañana – 19 de diciembre de 2026",
@@ -85,7 +92,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-20",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen agregado sin contenido propio"
  },
  {
   "titulo": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
