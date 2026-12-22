@@ -6,9 +6,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-12-21",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "consejo financiero general, sin relevancia técnica"
  },
  {
   "titulo": "La alarma de OpenAI vio que su IA se saltaba las barreras. No avisó a nadie porque se lo había pedido un humano",
@@ -17,9 +18,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "negocio",
+  "cat": "agentes",
   "dia": "2026-12-21",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "incidente de agente saltando barreras, contexto útil"
  },
  {
   "titulo": "Algunos CEOs ya no confían en frenar los ciberataques: ahora pagan negociadores de rescates por adelantado",
@@ -30,7 +32,8 @@
   "idioma": "es",
   "cat": "negocio",
   "dia": "2026-12-21",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "rescates y ciberseguridad empresarial, sin aplicación práctica"
  },
  {
   "titulo": "OpenAI acaba de resolver el tercer problema del milenio en tres meses. Y los expertos ya temen por la seguridad de nuestros mensajes",
@@ -39,9 +42,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "negocio",
+  "cat": "modelos",
   "dia": "2026-12-21",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "clickbait sobre matemáticas sin datos verificables"
  },
  {
   "titulo": "Hay una forma muy humana de ralentizar los ataques basados en agentes de IA: entretenerlos con videojuegos",
@@ -52,7 +56,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-21",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "curiosidad sobre defensa de agentes, sin aplicación"
  },
  {
   "titulo": "El peluche de Muse ya está en tu WhatsApp. Lo mejor que puedes hacer con él estas fiestas: felicitaciones horteras",
@@ -61,9 +66,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "desarrollo",
+  "cat": "otros",
   "dia": "2026-12-21",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "peluche de consumo y felicitaciones navideñas"
  },
  {
   "titulo": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
@@ -72,9 +78,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "desarrollo",
+  "cat": "datos",
   "dia": "2026-12-21",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Datasette en navegador, útil para explorar datos"
  },
  {
   "titulo": "Two 20-year-olds are building robots to replant forests",
@@ -83,9 +90,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-21",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "robótica de reforestación, sin relación con su trabajo"
  },
  {
   "titulo": "el salvaje mundo de la programación en 2027...",
@@ -96,7 +104,8 @@
   "idioma": "es",
   "cat": "desarrollo",
   "dia": "2026-12-21",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular vago sin contenido concreto"
  },
  {
   "titulo": "Ola de ciberataques + nuevo lenguaje de programación + Anthropic nerfea Opus + la IA puede espiarte",
@@ -107,7 +116,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-21",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "posible cambio en Opus, usado a diario"
  },
  {
   "titulo": "Resumen IA de la mañana – 20 de diciembre de 2026",
@@ -118,7 +128,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-21",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen genérico sin contenido concreto"
  },
  {
   "titulo": "De YouTube a conocimiento, yt-dlp + Whisper + IA",
@@ -129,7 +140,8 @@
   "idioma": "es",
   "cat": "multimedia",
   "dia": "2026-12-21",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "pipeline práctico con yt-dlp y Whisper"
  },
  {
   "titulo": "Adobe vivía de lo difícil que era usar Photoshop. Su problema es que ahora la IA se lo pone fácil a todo el mundo",
