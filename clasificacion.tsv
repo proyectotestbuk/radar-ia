@@ -5084,3 +5084,36 @@ https://www.youtube.com/watch?v=jpnT2t6ltxA	desarrollo	nada	titular vago sin con
 https://www.youtube.com/watch?v=tQT2NSGckb0	claude	medio	posible cambio en Opus, usado a diario
 https://rss.com/podcasts/resumen-ia-de-la-manana/3448980	otros	nada	resumen genérico sin contenido concreto
 https://atareao.es/podcast/de-youtube-a-conocimiento-yt-dlp-whisper-ia/	multimedia	alto	pipeline práctico con yt-dlp y Whisper
+https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon	agentes	nada	opinión sobre compras con agentes, sin datos
+https://www.xataka.com/seguridad/perder-clave-bitlocker-windows-puede-costarte-todos-tus-archivos-usuario-afirma-haberlo-evitado-ayuda-gpt-6-3-astra	otros	nada	anécdota de usuario sobre BitLocker, sin utilidad práctica
+https://www.xataka.com/empresas-y-economia/edenred-decide-apagar-parte-sus-apps-noche-fin-semana-ola-ciberataques-ue-acaba-recomendar-algo-muy-parecido	otros	nada	medida de una empresa sobre ciberataques, sin efecto aquí
+https://www.xataka.com/robotica-e-ia/mejores-modelos-ia-empiezan-a-no-salir-a-venta-para-usarlos-hay-que-recibir-invitacion	modelos	medio	acceso restringido a modelos frontera, contexto útil
+https://www.xataka.com/robotica-e-ia/anthropic-ha-lanzado-opus-5-6-sonnet-5-6-uno-quiere-ser-listo-otro-conquistar-trabajo-diario	claude	alto	lanzamiento de Opus 5.6 y Sonnet 5.6
+https://www.xataka.com/robotica-e-ia/bbva-quiere-dejar-cosas-claras-principio-tu-agente-ia-se-equivoca-tu-responsabilidad	agentes	medio	responsabilidad legal de agentes de IA, contexto útil
+https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia	claude	alto	guía práctica para borrar memoria de Claude y otras IA
+https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado	otros	nada	cita de directivo sin datos
+https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers	otros	medio	contexto de ciberataques en España, útil para sysadmin
+https://www.xataka.com/robotica-e-ia/a-modelos-ia-abiertos-china-les-han-salido-al-fin-dignos-competidores-eeuu-europa-dignos-verdad	modelos	medio	panorama de modelos abiertos chinos frente a Occidente
+https://simonwillison.net/2026/Dec/21/artificial-analysis/	modelos	nada	cita sin contenido concreto
+https://simonwillison.net/2026/Dec/21/claude-5-6/	claude	nada	repetición del anuncio de Opus 5.6
+https://simonwillison.net/2026/Dec/21/datasette-files/	datos	medio	herramienta Datasette de interés para DBA
+https://huggingface.co/blog/LiquidAI/lfm3-dflash2	local	medio	aceleración de inferencia local, sin herramienta concreta
+https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck	otros	nada	robótica con Isaac Sim, sin relación con su trabajo
+https://latent.space/p/ainews-claude-opus-sonnet-5-6/	claude	nada	repetición del anuncio de Opus 5.6
+https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/	negocio	nada	reinvención de Y Combinator, sin utilidad práctica
+https://latent.space/p/yc-ai/	negocio	nada	repetición de entrevista sobre Y Combinator
+https://www.youtube.com/watch?v=YacP2xlzrlY	negocio	nada	conversación sobre startups, sin utilidad práctica
+https://www.youtube.com/shorts/hSEQpCT99fA	claude	nada	repetición del anuncio de Opus 5.6
+https://claude.com/resources/articles/claude-3d-builds	claude	medio	funcionalidad de Claude para crear objetos 3D
+https://code.claude.com/docs/en/changelog#2-1-355	claude	nada	versión menor de Claude Code sin novedades descritas
+https://code.claude.com/docs/en/changelog#2-1-354	claude	nada	versión menor de Claude Code sin novedades descritas
+https://claude.dev/blog/getting-the-most-out-of-opus-5-6/	formacion	alto	guía práctica para sacar partido a Opus 5.6
+https://www.anthropic.com/news/updating-claudes-constitution	claude	medio	cambios en los principios de comportamiento de Claude
+https://www.anthropic.com/news/piloting-a-speed-limit	publico	nada	política de seguridad de Anthropic sin efecto práctico
+https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6	claude	nada	repetición del anuncio oficial de Opus 5.6
+https://www.youtube.com/watch?v=teykFL0_uAw	claude	nada	repetición con titular de clickbait
+https://www.youtube.com/shorts/k2YUvrvLItk	desarrollo	nada	anuncio no verificado y sin detalles
+https://www.youtube.com/shorts/jGsuqYWLcAY	otros	nada	opinión sin datos
+https://rss.com/podcasts/resumen-ia-de-la-manana/3452563	otros	nada	resumen genérico de noticias
+https://www.youtube.com/watch?v=FNYRLqo2o64	modelos	nada	comparativa de modelos en un videojuego
+https://www.youtube.com/watch?v=LUknbl8bMIQ	agentes	nada	titular de clickbait sin contenido concreto

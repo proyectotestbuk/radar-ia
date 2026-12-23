@@ -8,7 +8,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sobre compras con agentes, sin datos"
  },
  {
   "titulo": "Perder la clave de BitLocker en Windows puede costarte todos tus archivos. Un usuario afirma haberlo evitado con ayuda de GPT-6.3 Astra",
@@ -17,9 +18,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "modelos",
+  "cat": "otros",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "anécdota de usuario sobre BitLocker, sin utilidad práctica"
  },
  {
   "titulo": "Edenred decide apagar parte de sus apps de noche y en fin de semana ante la ola de ciberataques. La UE acaba de recomendar algo muy parecido",
@@ -28,9 +30,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "desarrollo",
+  "cat": "otros",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "medida de una empresa sobre ciberataques, sin efecto aquí"
  },
  {
   "titulo": "Los mejores modelos de IA empiezan a no salir a la venta: para usarlos hay que recibir una invitación",
@@ -41,7 +44,8 @@
   "idioma": "es",
   "cat": "modelos",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "acceso restringido a modelos frontera, contexto útil"
  },
  {
   "titulo": "Anthropic lanza Opus 5.6 y Sonnet 5.6: uno quiere ser el más listo y el otro conquistar el trabajo diario",
@@ -52,7 +56,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "lanzamiento de Opus 5.6 y Sonnet 5.6"
  },
  {
   "titulo": "BBVA quiere dejar las cosas claras desde el principio: si tu agente de IA se equivoca, es tu responsabilidad",
@@ -63,7 +68,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "responsabilidad legal de agentes de IA, contexto útil"
  },
  {
   "titulo": "Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA",
@@ -74,7 +80,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "guía práctica para borrar memoria de Claude y otras IA"
  },
  {
   "titulo": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\"",
@@ -83,9 +90,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "modelos",
+  "cat": "otros",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "cita de directivo sin datos"
  },
  {
   "titulo": "Por qué está habiendo tantos ciberataques en España (y en el mundo) este 2026: la IA ha disparado la productividad de los hackers",
@@ -96,7 +104,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "contexto de ciberataques en España, útil para sysadmin"
  },
  {
   "titulo": "A los modelos de IA abiertos de China les han salido al fin dignos competidores en EEUU y Europa. Pero dignos de verdad",
@@ -107,7 +116,8 @@
   "idioma": "es",
   "cat": "modelos",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "panorama de modelos abiertos chinos frente a Occidente"
  },
  {
   "titulo": "Quoting Artificial Analysis",
@@ -116,9 +126,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "modelos",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "cita sin contenido concreto"
  },
  {
   "titulo": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -129,7 +140,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "repetición del anuncio de Opus 5.6"
  },
  {
   "titulo": "Datasette Files (Datasette Advent Day 21)",
@@ -138,9 +150,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "herramienta Datasette de interés para DBA"
  },
  {
   "titulo": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -149,9 +162,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "local",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "aceleración de inferencia local, sin herramienta concreta"
  },
  {
   "titulo": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -160,9 +174,10 @@
   "fuente": "Hugging Face — Blog",
   "fuente_id": "hugging-face-blog",
   "idioma": "en",
-  "cat": "agentes",
+  "cat": "otros",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "robótica con Isaac Sim, sin relación con su trabajo"
  },
  {
   "titulo": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
@@ -173,7 +188,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "repetición del anuncio de Opus 5.6"
  },
  {
   "titulo": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
@@ -182,9 +198,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "reinvención de Y Combinator, sin utilidad práctica"
  },
  {
   "titulo": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
@@ -193,9 +210,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "desarrollo",
+  "cat": "negocio",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "repetición de entrevista sobre Y Combinator"
  },
  {
   "titulo": "Mike Krieger x David Rosenthal: What's next for startups",
@@ -204,9 +222,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "conversación sobre startups, sin utilidad práctica"
  },
  {
   "titulo": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -217,7 +236,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "repetición del anuncio de Opus 5.6"
  },
  {
   "titulo": "Turn ideas into physical objects with Claude 3D Builds",
@@ -228,7 +248,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "funcionalidad de Claude para crear objetos 3D"
  },
  {
   "titulo": "2.1.355",
@@ -237,9 +258,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "versión menor de Claude Code sin novedades descritas"
  },
  {
   "titulo": "2.1.354",
@@ -248,9 +270,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "versión menor de Claude Code sin novedades descritas"
  },
  {
   "titulo": "Getting the most out of Opus 5.6",
@@ -259,9 +282,10 @@
   "fuente": "Claude — blog técnico",
   "fuente_id": "claude-blog-t-cnico",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "formacion",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "alto",
+  "motivo": "guía práctica para sacar partido a Opus 5.6"
  },
  {
   "titulo": "Updating Claude’s constitution",
@@ -272,7 +296,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "cambios en los principios de comportamiento de Claude"
  },
  {
   "titulo": "Piloting a speed limit on AI self-improvement",
@@ -281,9 +306,10 @@
   "fuente": "Anthropic — noticias",
   "fuente_id": "anthropic-noticias",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "política de seguridad de Anthropic sin efecto práctico"
  },
  {
   "titulo": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -294,7 +320,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "repetición del anuncio oficial de Opus 5.6"
  },
  {
   "titulo": "Anthropic lanza Opus 5.6: mejor en TODO",
@@ -305,7 +332,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "repetición con titular de clickbait"
  },
  {
   "titulo": "¡Nuevo lenguaje de programación: Rattle! 🐍 Es de Anthropic, los creadores de Claude. Cada función",
@@ -314,9 +342,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "desarrollo",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "anuncio no verificado y sin detalles"
  },
  {
   "titulo": "La pandemia del impostor",
@@ -327,7 +356,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sin datos"
  },
  {
   "titulo": "Resumen IA de la mañana – 21 de diciembre de 2026",
@@ -338,7 +368,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen genérico de noticias"
  },
  {
   "titulo": "GPT 6.3 Astra vs Fable 5.2 vs DeepSeek: Who's BETTER At RuneScape?",
@@ -349,7 +380,8 @@
   "idioma": "en",
   "cat": "modelos",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "comparativa de modelos en un videojuego"
  },
  {
   "titulo": "THIS Is What Separates Great AI Agents From Bad Ones (Agent Experience)",
@@ -360,7 +392,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-22",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular de clickbait sin contenido concreto"
  },
  {
   "titulo": "Borja Adsuara, experto en derecho digital: \"No hay que sacar todo el dinero de los bancos, pero sí tener algo de efectivo por si ante un ataque pulsan el botón rojo\"",
