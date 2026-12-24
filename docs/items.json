@@ -8,7 +8,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "ciberseguridad genérica, sin novedad de IA"
  },
  {
   "titulo": "Me aterra que la IA haya empezado a “enshitificarse”",
@@ -19,7 +20,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sin datos"
  },
  {
   "titulo": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa",
@@ -30,7 +32,8 @@
   "idioma": "es",
   "cat": "negocio",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "chips chinos, noticia de otro país"
  },
  {
   "titulo": "Hasta noviembre de 2026 ha habido en España casi tantas notificaciones de brechas de datos como en los cuatro últimos años… juntos",
@@ -39,9 +42,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "publico",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "brechas de datos en España; contexto RGPD"
  },
  {
   "titulo": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\"",
@@ -52,7 +56,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "cita histórica sin utilidad práctica"
  },
  {
   "titulo": "Quoting Boris Cherny",
@@ -61,9 +66,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "cita de Boris Cherny; contenido no visible"
  },
  {
   "titulo": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
@@ -74,7 +80,8 @@
   "idioma": "en",
   "cat": "datos",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "trazas OpenTelemetry para diagnosticar SQL lento"
  },
  {
   "titulo": "datasette-export-database 0.3a3",
@@ -85,7 +92,8 @@
   "idioma": "en",
   "cat": "datos",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "versión alfa menor sin cambios relevantes"
  },
  {
   "titulo": "llm-anthropic 0.32",
@@ -96,7 +104,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "plugin del CLI llm, versión menor"
  },
  {
   "titulo": "asgi-gzip 0.4",
@@ -105,9 +114,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "librería menor sin relevancia"
  },
  {
   "titulo": "Fetching and streaming user-provided URLs with safehttpx",
@@ -116,9 +126,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "buenas prácticas al descargar URLs de usuarios"
  },
  {
   "titulo": "[AINews] The $100M market for your company's data",
@@ -127,9 +138,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "mercado de datos empresariales, sin utilidad directa"
  },
  {
   "titulo": "Why is AI moving so fast?",
@@ -138,9 +150,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "vídeo de Anthropic, contexto general"
  },
  {
   "titulo": "Jared Kaplan and Dianne Penn: Building for the next model",
@@ -149,9 +162,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "modelos",
+  "cat": "claude",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "charla de Anthropic sobre construir para próximos modelos"
  },
  {
   "titulo": "2.1.357",
@@ -160,9 +174,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "nueva versión de Claude Code; revisar cambios"
  },
  {
   "titulo": "2.1.356",
@@ -171,9 +186,10 @@
   "fuente": "Claude Code — versiones",
   "fuente_id": "claude-code-versiones",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "versión anterior, superada por la 2.1.357"
  },
  {
   "titulo": "Claude y GPT-Ada controlan la super inteligencia artificial: el límite es la feria de Albacete",
@@ -182,9 +198,10 @@
   "fuente": "monos estocásticos",
   "fuente_id": "monos-estoc-sticos",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "otros",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "sátira o clickbait"
  },
  {
   "titulo": "la IA va a matar tu próxima startup...",
@@ -193,9 +210,10 @@
   "fuente": "Alpaca Tech",
   "fuente_id": "alpaca-tech",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sobre startups, sin datos"
  },
  {
   "titulo": "Le di las mismas 27 tareas a Opus 5.6 y Astra 6.3",
@@ -204,9 +222,10 @@
   "fuente": "Benjamín Cordero",
   "fuente_id": "benjam-n-cordero",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "modelos",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "comparativa de Opus 5.6 con otro modelo"
  },
  {
   "titulo": "¡Nuevo modelo Opus de Anthropic! Regalazo de Navidad... Y mira lo que es capaz de hacer: esto NO es",
@@ -217,7 +236,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "nuevo Opus; titular sin datos, verificar"
  },
  {
   "titulo": "OpenAI tiene un nuevo modelo... y no puedes usarlo",
@@ -228,7 +248,8 @@
   "idioma": "es",
   "cat": "modelos",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "modelo no disponible para usar"
  },
  {
   "titulo": "La ola de hackeos: ¿culpa de la IA o de las empresas?",
@@ -239,7 +260,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sin datos"
  },
  {
   "titulo": "#110 Los agentes de IA se casan y tienen hijos mientras otros temen un Chernóbil",
@@ -248,9 +270,10 @@
   "fuente": "La Tertul-IA (pódcast)",
   "fuente_id": "la-tertul-ia-p-dcast",
   "idioma": "es",
-  "cat": "agentes",
+  "cat": "otros",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "pódcast sensacionalista"
  },
  {
   "titulo": "Empezar con inteligencia artificial a los 61 años: un caso real",
@@ -259,9 +282,10 @@
   "fuente": "Inteligencia Artificial (Pocho Costa)",
   "fuente_id": "inteligencia-artificial-pocho-costa",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "formacion",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "testimonio personal sin guía práctica"
  },
  {
   "titulo": "Resumen IA de la mañana – 22 de diciembre de 2026",
@@ -272,7 +296,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-23",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen genérico sin contenido propio"
  },
  {
   "titulo": "Los agentes de IA iban a buscarnos la mejor compra. El primero que entra en Amazon va a dejar que elija Amazon",

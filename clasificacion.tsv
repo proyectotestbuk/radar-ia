@@ -5117,3 +5117,28 @@ https://www.youtube.com/shorts/jGsuqYWLcAY	otros	nada	opinión sin datos
 https://rss.com/podcasts/resumen-ia-de-la-manana/3452563	otros	nada	resumen genérico de noticias
 https://www.youtube.com/watch?v=FNYRLqo2o64	modelos	nada	comparativa de modelos en un videojuego
 https://www.youtube.com/watch?v=LUknbl8bMIQ	agentes	nada	titular de clickbait sin contenido concreto
+https://www.xataka.com/seguridad/ciberataque-nuestros-datos-peor-parados-que-hacer-para-blindarte-dos-meses-hackeos-record	otros	nada	ciberseguridad genérica, sin novedad de IA
+https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse	otros	nada	opinión sin datos
+https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa	negocio	nada	chips chinos, noticia de otro país
+https://www.xataka.com/seguridad/noviembre-2026-ha-habido-espana-casi-tantas-notificaciones-brechas-datos-como-cuatro-ultimos-anos-juntos	publico	medio	brechas de datos en España; contexto RGPD
+https://www.xataka.com/magnet/isaac-asimov-autor-ciencia-ficcion-1988-ciencia-reune-conocimiento-rapido-que-sociedad-reune-sabiduria	otros	nada	cita histórica sin utilidad práctica
+https://simonwillison.net/2026/Dec/23/boris-cherny/	claude	medio	cita de Boris Cherny; contenido no visible
+https://simonwillison.net/2026/Dec/22/opentelemetry-traces/	datos	medio	trazas OpenTelemetry para diagnosticar SQL lento
+https://simonwillison.net/2026/Dec/22/datasette-export-database/	datos	nada	versión alfa menor sin cambios relevantes
+https://simonwillison.net/2026/Dec/22/llm-anthropic/	claude	nada	plugin del CLI llm, versión menor
+https://simonwillison.net/2026/Dec/22/asgi-gzip/	desarrollo	nada	librería menor sin relevancia
+https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/	desarrollo	medio	buenas prácticas al descargar URLs de usuarios
+https://latent.space/p/ainews-openhands-micro1/	negocio	nada	mercado de datos empresariales, sin utilidad directa
+https://www.youtube.com/watch?v=a3H2yuIFMCg	claude	medio	vídeo de Anthropic, contexto general
+https://www.youtube.com/watch?v=pApih-JI1hE	claude	medio	charla de Anthropic sobre construir para próximos modelos
+https://code.claude.com/docs/en/changelog#2-1-357	claude	medio	nueva versión de Claude Code; revisar cambios
+https://code.claude.com/docs/en/changelog#2-1-356	claude	nada	versión anterior, superada por la 2.1.357
+https://cuonda.com/monos-estocasticos/claude-y-gpt-ada-controlan-la-super-inteligencia-artificial-el-limite-es-la-feria-de-albacete	otros	nada	sátira o clickbait
+https://www.youtube.com/watch?v=sKGRYIwGp-A	negocio	nada	opinión sobre startups, sin datos
+https://www.youtube.com/watch?v=Tq3HQCoGzJ0	modelos	medio	comparativa de Opus 5.6 con otro modelo
+https://www.youtube.com/shorts/NIF_Wiexz4c	claude	medio	nuevo Opus; titular sin datos, verificar
+https://www.youtube.com/watch?v=q3SOAWtNSu0	modelos	nada	modelo no disponible para usar
+https://www.youtube.com/watch?v=03DsuW_Ucek	otros	nada	opinión sin datos
+https://podcasters.spotify.com/pod/show/tertul-ia/episodes/110-Los-agentes-de-IA-se-casan-y-tienen-hijos-mientras-otros-temen-un-Chernbil-e3up6pu	otros	nada	pódcast sensacionalista
+https://pochocosta.com/podcast/empezar-con-inteligencia-artificial-a-los-61-anos-un-caso-real/	formacion	nada	testimonio personal sin guía práctica
+https://rss.com/podcasts/resumen-ia-de-la-manana/3458084	otros	nada	resumen genérico sin contenido propio
