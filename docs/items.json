@@ -1,5 +1,137 @@
 [
  {
+  "titulo": "Qué fácil es echarle la culpa a la IA de los ciberataques con la casa sin barrer",
+  "url": "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer",
+  "fecha": "2026-12-23T17:30:29+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-24",
+  "interes": "?"
+ },
+ {
+  "titulo": "Dos investigadores han buscado grietas en los agentes de IA de Anthropic. Han encontrado al empleado con todas las llaves de la oficina",
+  "url": "https://www.xataka.com/robotica-e-ia/dos-investigadores-han-buscado-grietas-agentes-ia-anthropic-han-encontrado-al-empleado-todas-llaves-oficina",
+  "fecha": "2026-12-23T14:30:26+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-12-24",
+  "interes": "?"
+ },
+ {
+  "titulo": "Sigue el \"calendario de hackviento\" en tiempo real con los ciberataques en España este diciembre",
+  "url": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre",
+  "fecha": "2026-12-23T12:47:00+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-24",
+  "interes": "?"
+ },
+ {
+  "titulo": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
+  "url": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
+  "fecha": "2026-12-23T12:00:30+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "modelos",
+  "dia": "2026-12-24",
+  "interes": "?"
+ },
+ {
+  "titulo": "Datasette Edit (Datasette Advent Day 23)",
+  "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+  "fecha": "2026-12-23T23:55:15+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-24",
+  "interes": "?"
+ },
+ {
+  "titulo": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+  "url": "https://latent.space/p/ainews-agent-oversight/",
+  "fecha": "2026-12-24T08:09:05+00:00",
+  "fuente": "Latent Space",
+  "fuente_id": "latent-space",
+  "idioma": "en",
+  "cat": "claude",
+  "dia": "2026-12-24",
+  "interes": "?"
+ },
+ {
+  "titulo": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+  "url": "https://latent.space/p/openai-agentic-modes/",
+  "fecha": "2026-12-23T15:00:00+00:00",
+  "fuente": "Latent Space",
+  "fuente_id": "latent-space",
+  "idioma": "en",
+  "cat": "negocio",
+  "dia": "2026-12-24",
+  "interes": "?"
+ },
+ {
+  "titulo": "2.1.358",
+  "url": "https://code.claude.com/docs/en/changelog#2-1-358",
+  "fecha": "2026-12-24T06:08:36+00:00",
+  "fuente": "Claude Code — versiones",
+  "fuente_id": "claude-code-versiones",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-24",
+  "interes": "?"
+ },
+ {
+  "titulo": "Así está usando la gente Claude Opus 5.6",
+  "url": "https://www.youtube.com/watch?v=qK6S4ja7x30",
+  "fecha": "2026-12-23T20:07:15+00:00",
+  "fuente": "Benjamín Cordero",
+  "fuente_id": "benjam-n-cordero",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-12-24",
+  "interes": "?"
+ },
+ {
+  "titulo": "He creado una película interactiva con GPT-6.3-Astra y Muse Video 2",
+  "url": "https://www.youtube.com/watch?v=2Ny67SAw7JA",
+  "fecha": "2026-12-23T19:00:24+00:00",
+  "fuente": "midudev",
+  "fuente_id": "midudev",
+  "idioma": "es",
+  "cat": "multimedia",
+  "dia": "2026-12-24",
+  "interes": "?"
+ },
+ {
+  "titulo": "No te fíes de Claude Code cuando dice que ha terminado",
+  "url": "https://www.youtube.com/shorts/cIV1KOvDpL8",
+  "fecha": "2026-12-23T15:00:30+00:00",
+  "fuente": "MoureDev",
+  "fuente_id": "mouredev",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-12-24",
+  "interes": "?"
+ },
+ {
+  "titulo": "Resumen IA de la mañana – 23 de diciembre de 2026",
+  "url": "https://rss.com/podcasts/resumen-ia-de-la-manana/3460922",
+  "fecha": "2026-12-23T14:00:47+00:00",
+  "fuente": "Resumen IA de la mañana",
+  "fuente_id": "resumen-ia-de-la-ma-ana",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-24",
+  "interes": "?"
+ },
+ {
   "titulo": "Con tanto ciberataque nuestros datos son los peor parados: qué hacer para protegerte al máximo tras dos meses de hackeos récord",
   "url": "https://www.xataka.com/seguridad/ciberataque-nuestros-datos-peor-parados-que-hacer-para-blindarte-dos-meses-hackeos-record",
   "fecha": "2026-12-23T08:00:00+00:00",
