@@ -1,5 +1,104 @@
 [
  {
+  "titulo": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+  "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+  "fecha": "2026-12-25T11:31:54+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "modelos",
+  "dia": "2026-12-25",
+  "interes": "?"
+ },
+ {
+  "titulo": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+  "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+  "fecha": "2026-12-24T22:58:15+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "datos",
+  "dia": "2026-12-25",
+  "interes": "?"
+ },
+ {
+  "titulo": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+  "url": "https://latent.space/p/greptile/",
+  "fecha": "2026-12-24T19:22:22+00:00",
+  "fuente": "Latent Space",
+  "fuente_id": "latent-space",
+  "idioma": "en",
+  "cat": "desarrollo",
+  "dia": "2026-12-25",
+  "interes": "?"
+ },
+ {
+  "titulo": "aprender IA es una pérdida de tiempo...",
+  "url": "https://www.youtube.com/watch?v=_51JsIDezpA",
+  "fecha": "2026-12-24T20:00:02+00:00",
+  "fuente": "Alpaca Tech",
+  "fuente_id": "alpaca-tech",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-25",
+  "interes": "?"
+ },
+ {
+  "titulo": "La nueva era de Claude Code: 12 cambios según su creador",
+  "url": "https://www.youtube.com/watch?v=fhwIQE1ehb0",
+  "fecha": "2026-12-24T20:48:46+00:00",
+  "fuente": "Benjamín Cordero",
+  "fuente_id": "benjam-n-cordero",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-12-25",
+  "interes": "?"
+ },
+ {
+  "titulo": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
+  "url": "https://www.youtube.com/watch?v=LJXDQSw6bw0",
+  "fecha": "2026-12-24T19:00:06+00:00",
+  "fuente": "midudev",
+  "fuente_id": "midudev",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-12-25",
+  "interes": "?"
+ },
+ {
+  "titulo": "¡El Claude Code de los hackers! Un agente de IA de código abierto creado para encontrar vulnerabili",
+  "url": "https://www.youtube.com/shorts/3wDUXnPCETg",
+  "fecha": "2026-12-24T18:34:46+00:00",
+  "fuente": "midudev",
+  "fuente_id": "midudev",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-12-25",
+  "interes": "?"
+ },
+ {
+  "titulo": "Anthropic limita a Claude (menos para ellos)",
+  "url": "https://www.youtube.com/watch?v=3oZgQfKyVsI",
+  "fecha": "2026-12-24T15:00:06+00:00",
+  "fuente": "midudev",
+  "fuente_id": "midudev",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-12-25",
+  "interes": "?"
+ },
+ {
+  "titulo": "Resumen IA de la mañana – 24 de diciembre de 2026",
+  "url": "https://rss.com/podcasts/resumen-ia-de-la-manana/3464920",
+  "fecha": "2026-12-24T14:02:03+00:00",
+  "fuente": "Resumen IA de la mañana",
+  "fuente_id": "resumen-ia-de-la-ma-ana",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-25",
+  "interes": "?"
+ },
+ {
   "titulo": "Qué fácil es echarle la culpa a la IA de los ciberataques con la casa sin barrer",
   "url": "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer",
   "fecha": "2026-12-23T17:30:29+00:00",
