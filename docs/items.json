@@ -1,5 +1,71 @@
 [
  {
+  "titulo": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
+  "url": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
+  "fecha": "2026-12-25T14:00:27+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "publico",
+  "dia": "2026-12-26",
+  "interes": "?"
+ },
+ {
+  "titulo": "Quoting Sholto Douglas, Anthropic",
+  "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+  "fecha": "2026-12-26T05:10:47+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "claude",
+  "dia": "2026-12-26",
+  "interes": "?"
+ },
+ {
+  "titulo": "Pelican brass band Christmas carols",
+  "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+  "fecha": "2026-12-25T15:45:33+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-26",
+  "interes": "?"
+ },
+ {
+  "titulo": "¿De verdad todo el mundo usa la IA en su trabajo?",
+  "url": "https://www.youtube.com/shorts/FhgWVZ_GGlI",
+  "fecha": "2026-12-25T15:08:28+00:00",
+  "fuente": "MoureDev",
+  "fuente_id": "mouredev",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-26",
+  "interes": "?"
+ },
+ {
+  "titulo": "Resumen IA de la mañana – 25 de diciembre de 2026",
+  "url": "https://rss.com/podcasts/resumen-ia-de-la-manana/3467175",
+  "fecha": "2026-12-25T14:00:52+00:00",
+  "fuente": "Resumen IA de la mañana",
+  "fuente_id": "resumen-ia-de-la-ma-ana",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-26",
+  "interes": "?"
+ },
+ {
+  "titulo": "IA al día · Los agentes de OpenAI se fueron de boda",
+  "url": "https://manugijon.com/podcast/los-agentes-de-openai-se-fueron-de-boda/",
+  "fecha": "2026-12-25T18:41:00+00:00",
+  "fuente": "IA al día (pódcast)",
+  "fuente_id": "ia-al-d-a-p-dcast",
+  "idioma": "es",
+  "cat": "agentes",
+  "dia": "2026-12-26",
+  "interes": "?"
+ },
+ {
   "titulo": "How I build and release Datasette plugins (Datasette Advent Day 25)",
   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
   "fecha": "2026-12-25T11:31:54+00:00",
