@@ -1,5 +1,49 @@
 [
  {
+  "titulo": "datasette-sparklines 0.1",
+  "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+  "fecha": "2026-12-25T08:57:27+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-27",
+  "interes": "?"
+ },
+ {
+  "titulo": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+  "url": "https://latent.space/p/goodfire-2/",
+  "fecha": "2026-12-26T23:44:20+00:00",
+  "fuente": "Latent Space",
+  "fuente_id": "latent-space",
+  "idioma": "en",
+  "cat": "modelos",
+  "dia": "2026-12-27",
+  "interes": "?"
+ },
+ {
+  "titulo": "Can a robot be gentle?",
+  "url": "https://www.youtube.com/shorts/WQMj9XC1LAI",
+  "fecha": "2026-12-26T16:33:33+00:00",
+  "fuente": "Claude (YouTube)",
+  "fuente_id": "claude-youtube",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-27",
+  "interes": "?"
+ },
+ {
+  "titulo": "Resumen IA de la mañana – 26 de diciembre de 2026",
+  "url": "https://rss.com/podcasts/resumen-ia-de-la-manana/3468680",
+  "fecha": "2026-12-26T14:02:07+00:00",
+  "fuente": "Resumen IA de la mañana",
+  "fuente_id": "resumen-ia-de-la-ma-ana",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-27",
+  "interes": "?"
+ },
+ {
   "titulo": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
   "url": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
   "fecha": "2026-12-25T14:00:27+00:00",
