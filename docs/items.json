@@ -8,7 +8,8 @@
   "idioma": "es",
   "cat": "publico",
   "dia": "2026-12-26",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Filtraciones de datos y sanciones según la ley"
  },
  {
   "titulo": "Quoting Sholto Douglas, Anthropic",
@@ -19,7 +20,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-26",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Cita sin contenido útil"
  },
  {
   "titulo": "Pelican brass band Christmas carols",
@@ -30,7 +32,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-26",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Anécdota sin utilidad práctica"
  },
  {
   "titulo": "¿De verdad todo el mundo usa la IA en su trabajo?",
@@ -41,7 +44,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-26",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Opinión sin datos"
  },
  {
   "titulo": "Resumen IA de la mañana – 25 de diciembre de 2026",
@@ -52,7 +56,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-26",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Resumen genérico sin contenido concreto"
  },
  {
   "titulo": "IA al día · Los agentes de OpenAI se fueron de boda",
@@ -61,9 +66,10 @@
   "fuente": "IA al día (pódcast)",
   "fuente_id": "ia-al-d-a-p-dcast",
   "idioma": "es",
-  "cat": "agentes",
+  "cat": "otros",
   "dia": "2026-12-26",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Cotilleo sin utilidad práctica"
  },
  {
   "titulo": "How I build and release Datasette plugins (Datasette Advent Day 25)",
