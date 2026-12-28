@@ -292,9 +292,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "datos",
   "dia": "2026-12-27",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "versión menor de plugin; sin cambios relevantes"
  },
  {
   "titulo": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
@@ -305,7 +306,8 @@
   "idioma": "en",
   "cat": "modelos",
   "dia": "2026-12-27",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "entrevista sobre interpretabilidad; opinión sin datos"
  },
  {
   "titulo": "Can a robot be gentle?",
@@ -314,9 +316,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-27",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "vídeo de robótica sin relación práctica"
  },
  {
   "titulo": "Resumen IA de la mañana – 26 de diciembre de 2026",
@@ -327,7 +330,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-27",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen genérico sin contenido concreto"
  },
  {
   "titulo": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
