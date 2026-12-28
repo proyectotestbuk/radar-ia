@@ -1,5 +1,137 @@
 [
  {
+  "titulo": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
+  "url": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+  "fecha": "2026-12-28T09:30:33+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-12-28",
+  "interes": "?"
+ },
+ {
+  "titulo": "Publishing Git repos with a static site generator",
+  "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+  "fecha": "2026-12-27T12:25:25+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-28",
+  "interes": "?"
+ },
+ {
+  "titulo": "Endings and Beginnings",
+  "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+  "fecha": "2026-12-27T11:54:04+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-28",
+  "interes": "?"
+ },
+ {
+  "titulo": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+  "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+  "fecha": "2026-12-27T10:05:56+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-28",
+  "interes": "?"
+ },
+ {
+  "titulo": "Is It Still Worth Learning to Code in the Age of AI?",
+  "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+  "fecha": "2026-12-21T23:10:40+00:00",
+  "fuente": "Ahead of AI (Raschka)",
+  "fuente_id": "ahead-of-ai-raschka",
+  "idioma": "en",
+  "cat": "desarrollo",
+  "dia": "2026-12-28",
+  "interes": "?"
+ },
+ {
+  "titulo": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+  "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+  "fecha": "2026-12-21T22:53:28+00:00",
+  "fuente": "Ahead of AI (Raschka)",
+  "fuente_id": "ahead-of-ai-raschka",
+  "idioma": "en",
+  "cat": "modelos",
+  "dia": "2026-12-28",
+  "interes": "?"
+ },
+ {
+  "titulo": "Machines I Built in My Sleep",
+  "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+  "fecha": "2026-12-21T19:38:51+00:00",
+  "fuente": "One Useful Thing (Mollick)",
+  "fuente_id": "one-useful-thing-mollick",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-28",
+  "interes": "?"
+ },
+ {
+  "titulo": "A place where the little wins add up",
+  "url": "https://www.youtube.com/shorts/mx0oTbSDXE8",
+  "fecha": "2026-12-27T16:46:20+00:00",
+  "fuente": "Claude (YouTube)",
+  "fuente_id": "claude-youtube",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-28",
+  "interes": "?"
+ },
+ {
+  "titulo": "El Arte de Ganar en Tecnología",
+  "url": "https://www.youtube.com/watch?v=QvYj7AL9bYQ",
+  "fecha": "2026-12-27T20:00:19+00:00",
+  "fuente": "Alpaca Tech",
+  "fuente_id": "alpaca-tech",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-28",
+  "interes": "?"
+ },
+ {
+  "titulo": "El mejor uso que le he dado a Claude Duet",
+  "url": "https://www.youtube.com/watch?v=MzaTC_-_JOg",
+  "fecha": "2026-12-27T20:21:00+00:00",
+  "fuente": "Benjamín Cordero",
+  "fuente_id": "benjam-n-cordero",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-12-28",
+  "interes": "?"
+ },
+ {
+  "titulo": "¿Para qué sirve un portafolio si la IA hace las apps?",
+  "url": "https://www.youtube.com/shorts/47K1nGomJNI",
+  "fecha": "2026-12-27T15:08:39+00:00",
+  "fuente": "MoureDev",
+  "fuente_id": "mouredev",
+  "idioma": "es",
+  "cat": "desarrollo",
+  "dia": "2026-12-28",
+  "interes": "?"
+ },
+ {
+  "titulo": "Resumen IA de la mañana – 27 de diciembre de 2026",
+  "url": "https://rss.com/podcasts/resumen-ia-de-la-manana/3470984",
+  "fecha": "2026-12-27T14:05:44+00:00",
+  "fuente": "Resumen IA de la mañana",
+  "fuente_id": "resumen-ia-de-la-ma-ana",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-28",
+  "interes": "?"
+ },
+ {
   "titulo": "datasette-sparklines 0.1",
   "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
   "fecha": "2026-12-25T08:57:27+00:00",
