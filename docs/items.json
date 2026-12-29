@@ -162,7 +162,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "clickbait sin datos sobre supuesto espionaje"
  },
  {
   "titulo": "Publishing Git repos with a static site generator",
@@ -171,9 +172,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "tema de nicho sin relación con su trabajo"
  },
  {
   "titulo": "Endings and Beginnings",
@@ -184,7 +186,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "anuncio personal sin contenido técnico"
  },
  {
   "titulo": "You Can't Force People to Fix Things: An Interview with Colin Percival",
@@ -195,7 +198,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "entrevista sobre seguridad de software, sin IA"
  },
  {
   "titulo": "Is It Still Worth Learning to Code in the Age of AI?",
@@ -204,9 +208,10 @@
   "fuente": "Ahead of AI (Raschka)",
   "fuente_id": "ahead-of-ai-raschka",
   "idioma": "en",
-  "cat": "desarrollo",
+  "cat": "formacion",
   "dia": "2026-12-28",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "debate sobre aprender a programar con IA"
  },
  {
   "titulo": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
@@ -217,7 +222,8 @@
   "idioma": "en",
   "cat": "modelos",
   "dia": "2026-12-28",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Qwen4 abierto, útil para probar en local"
  },
  {
   "titulo": "Machines I Built in My Sleep",
@@ -226,9 +232,10 @@
   "fuente": "One Useful Thing (Mollick)",
   "fuente_id": "one-useful-thing-mollick",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "anécdota personal sin datos útiles"
  },
  {
   "titulo": "A place where the little wins add up",
@@ -237,9 +244,10 @@
   "fuente": "Claude (YouTube)",
   "fuente_id": "claude-youtube",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "claude",
   "dia": "2026-12-28",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "titular vago de vídeo promocional"
  },
  {
   "titulo": "El Arte de Ganar en Tecnología",
@@ -250,7 +258,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular motivacional genérico, sin contenido"
  },
  {
   "titulo": "El mejor uso que le he dado a Claude Duet",
@@ -261,7 +270,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "anécdota de uso sin detalle técnico"
  },
  {
   "titulo": "¿Para qué sirve un portafolio si la IA hace las apps?",
@@ -272,7 +282,8 @@
   "idioma": "es",
   "cat": "desarrollo",
   "dia": "2026-12-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sobre portafolios sin datos técnicos"
  },
  {
   "titulo": "Resumen IA de la mañana – 27 de diciembre de 2026",
@@ -283,7 +294,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-28",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen genérico sin contenido propio"
  },
  {
   "titulo": "datasette-sparklines 0.1",
