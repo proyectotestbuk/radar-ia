@@ -8,7 +8,8 @@
   "idioma": "es",
   "cat": "desarrollo",
   "dia": "2026-12-29",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Función de ChatGPT en móvil, sin efecto para Juan"
  },
  {
   "titulo": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
@@ -19,7 +20,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-29",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Privacidad de Claude en equipos; conviene conocer la explicación"
  },
  {
   "titulo": "Madrid tiene un plan de 878 millones de euros para digitalizar su Administración: más IA, menos papeleo y un escudo contra ciberataques",
@@ -30,7 +32,8 @@
   "idioma": "es",
   "cat": "publico",
   "dia": "2026-12-29",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Plan de IA en administración pública; contexto útil"
  },
  {
   "titulo": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
@@ -39,9 +42,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "negocio",
+  "cat": "otros",
   "dia": "2026-12-29",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Cita genérica sin datos ni contenido útil"
  },
  {
   "titulo": "Ya puedes pedir un correo con tu nombre desde WhatsApp. Es para Muse y lo perderás si no lo reservas",
@@ -50,9 +54,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "desarrollo",
+  "cat": "otros",
   "dia": "2026-12-29",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Promoción de servicio de correo, sin utilidad"
  },
  {
   "titulo": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
@@ -61,9 +66,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "claude",
+  "cat": "negocio",
   "dia": "2026-12-29",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Bolsa y sentimiento sobre Anthropic, sin datos técnicos"
  },
  {
   "titulo": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
@@ -72,9 +78,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "multimedia",
   "dia": "2026-12-29",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Tendencias generales de entretenimiento, sin aplicación práctica"
  },
  {
   "titulo": "Finding a new dwarf planet with Claude",
@@ -85,7 +92,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-29",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Caso de uso de Claude como ejemplo de análisis"
  },
  {
   "titulo": "Claude te espía + React usará Rust + nuevo lenguaje: Blood + modelo abierto al nivel Opus 5.5",
@@ -94,9 +102,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "modelos",
   "dia": "2026-12-29",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "Modelo abierto a nivel Opus; resto es clickbait"
  },
  {
   "titulo": "Aprendo una herramienta de IA y ya voy tarde",
@@ -107,7 +116,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-29",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Reflexión personal sin contenido técnico"
  },
  {
   "titulo": "#111 9 PREDICCIONES DE IA PARA 2027: ni teclado, ni Excel, ni becarios",
@@ -118,7 +128,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-29",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Predicciones de opinión sin datos"
  },
  {
   "titulo": "Santiago Bilinkis: ¿hay algo peor que la extinción humana?",
@@ -129,7 +140,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-29",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Debate filosófico sin relación con su trabajo"
  },
  {
   "titulo": "Resumen IA de la mañana – 28 de diciembre de 2026",
@@ -140,7 +152,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-29",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Resumen genérico sin contenido concreto"
  },
  {
   "titulo": "GPT-Live-1.2 Builds WITH Me: VIDEO Prompts with Pi, Astra, and Herdr",
@@ -151,7 +164,8 @@
   "idioma": "en",
   "cat": "multimedia",
   "dia": "2026-12-29",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "Tutorial de prompts de vídeo con GPT, poco aplicable"
  },
  {
   "titulo": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
