@@ -6,9 +6,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "negocio",
   "dia": "2026-12-30",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión sin datos sobre empresas con IA"
  },
  {
   "titulo": "La DGT lleva más de una semana en jaque. El presunto responsable es un joven de 21 años con una herramienta de IA",
@@ -17,9 +18,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "publico",
   "dia": "2026-12-30",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "incidente en organismo público, contexto útil de seguridad"
  },
  {
   "titulo": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
@@ -28,9 +30,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "modelos",
+  "cat": "negocio",
   "dia": "2026-12-30",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "robo de código sin datos concretos"
  },
  {
   "titulo": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
@@ -39,9 +42,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "negocio",
   "dia": "2026-12-30",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "opinión y clickbait sobre Facebook y Anthropic"
  },
  {
   "titulo": "Jarvis",
@@ -52,7 +56,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-30",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular sin contexto suficiente"
  },
  {
   "titulo": "Quoting Amos Wenger",
@@ -63,7 +68,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-30",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "cita sin contexto suficiente"
  },
  {
   "titulo": "Datasette video advent calendar retrospective",
@@ -72,9 +78,10 @@
   "fuente": "Simon Willison",
   "fuente_id": "simon-willison",
   "idioma": "en",
-  "cat": "multimedia",
+  "cat": "datos",
   "dia": "2026-12-30",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "retrospectiva de Datasette, herramienta de datos útil"
  },
  {
   "titulo": "[AINews] AI Engineer Europe: the Major Themes of 2027",
@@ -83,9 +90,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-30",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "resumen de tendencias de conferencia sobre IA"
  },
  {
   "titulo": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
@@ -94,9 +102,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "otros",
+  "cat": "multimedia",
   "dia": "2026-12-30",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "conversación sobre voz en IA, útil para Diky"
  },
  {
   "titulo": "Guía para la IA 2027: qué hacer si los agentes toman el control de la empresa y te invitan a su boda",
@@ -107,7 +116,8 @@
   "idioma": "es",
   "cat": "agentes",
   "dia": "2026-12-30",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "clickbait humorístico sin contenido útil"
  },
  {
   "titulo": "nos van a hackear a todos...",
@@ -118,7 +128,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-30",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "clickbait sin contenido concreto"
  },
  {
   "titulo": "Contaminaron el Mapocho, así que hice un juego para limpiarlo",
@@ -127,9 +138,10 @@
   "fuente": "Benjamín Cordero",
   "fuente_id": "benjam-n-cordero",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-30",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "proyecto personal chileno sin efecto aquí"
  },
  {
   "titulo": "El creador de Claude Code tiene un consejo para programadores (y es polémico)",
@@ -140,7 +152,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-30",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "consejo del creador de Claude Code, opinión polémica"
  },
  {
   "titulo": "Resumen IA de la mañana – 29 de diciembre de 2026",
@@ -151,7 +164,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-30",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen genérico sin contenido concreto"
  },
  {
   "titulo": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
