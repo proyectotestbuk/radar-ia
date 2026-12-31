@@ -1,5 +1,126 @@
 [
  {
+  "titulo": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
+  "url": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+  "fecha": "2026-12-31T08:29:00+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-12-31",
+  "interes": "?"
+ },
+ {
+  "titulo": "Ya es oficial: la NSA desvela qué cifrados de internet \"son los más vulnerables y deben mitigarse de inmediato",
+  "url": "https://www.xataka.com/seguridad/nsa-vuelve-a-carga-migracion-poscuantica-estos-algoritmos-que-quiere-jubilar-cuanto-antes",
+  "fecha": "2026-12-31T06:49:00+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-31",
+  "interes": "?"
+ },
+ {
+  "titulo": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
+  "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+  "fecha": "2026-12-30T15:13:48+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "datos",
+  "dia": "2026-12-31",
+  "interes": "?"
+ },
+ {
+  "titulo": "Quoting Helen Toner",
+  "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+  "fecha": "2026-12-30T12:44:22+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2026-12-31",
+  "interes": "?"
+ },
+ {
+  "titulo": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+  "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+  "fecha": "2026-12-31T06:33:49+00:00",
+  "fuente": "Latent Space",
+  "fuente_id": "latent-space",
+  "idioma": "en",
+  "cat": "multimedia",
+  "dia": "2026-12-31",
+  "interes": "?"
+ },
+ {
+  "titulo": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+  "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+  "fecha": "2026-12-30T22:45:31+00:00",
+  "fuente": "Latent Space",
+  "fuente_id": "latent-space",
+  "idioma": "en",
+  "cat": "agentes",
+  "dia": "2026-12-31",
+  "interes": "?"
+ },
+ {
+  "titulo": "Preserving Japanese woodworking with Claude",
+  "url": "https://www.youtube.com/watch?v=zr6kxzhLTU0",
+  "fecha": "2026-12-30T18:25:12+00:00",
+  "fuente": "Claude (YouTube)",
+  "fuente_id": "claude-youtube",
+  "idioma": "en",
+  "cat": "claude",
+  "dia": "2026-12-31",
+  "interes": "?"
+ },
+ {
+  "titulo": "🚨 ¡Han hackeado a Google! Y se han llevado código de dos de sus modelos de IA: Gemini 4 Hydrogen y",
+  "url": "https://www.youtube.com/shorts/L9H8skOptJs",
+  "fecha": "2026-12-30T17:16:14+00:00",
+  "fuente": "midudev",
+  "fuente_id": "midudev",
+  "idioma": "es",
+  "cat": "modelos",
+  "dia": "2026-12-31",
+  "interes": "?"
+ },
+ {
+  "titulo": "Lo que escondía Claude es peor de lo que crees",
+  "url": "https://www.youtube.com/watch?v=U0D5X1IGU9w",
+  "fecha": "2026-12-30T14:41:11+00:00",
+  "fuente": "midudev",
+  "fuente_id": "midudev",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2026-12-31",
+  "interes": "?"
+ },
+ {
+  "titulo": "Resumen IA de la mañana – 30 de diciembre de 2026",
+  "url": "https://rss.com/podcasts/resumen-ia-de-la-manana/3485608",
+  "fecha": "2026-12-30T14:03:03+00:00",
+  "fuente": "Resumen IA de la mañana",
+  "fuente_id": "resumen-ia-de-la-ma-ana",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-31",
+  "interes": "?"
+ },
+ {
+  "titulo": "Adiós Docker, adiós Dockge, adiós Headscale: así he cambiado mis servidores en 2026",
+  "url": "https://atareao.es/podcast/adios-docker-adios-dockge-adios-headscale-asi-he-cambiado-mis-servidores-en-2026/",
+  "fecha": "2026-12-31T09:00:00+00:00",
+  "fuente": "atareao con Linux",
+  "fuente_id": "atareao-con-linux",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2026-12-31",
+  "interes": "?"
+ },
+ {
   "titulo": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\"",
   "url": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas",
   "fecha": "2026-12-30T11:07:25+00:00",
