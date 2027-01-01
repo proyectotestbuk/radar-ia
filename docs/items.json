@@ -1,5 +1,137 @@
 [
  {
+  "titulo": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
+  "url": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
+  "fecha": "2027-01-01T11:00:48+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "publico",
+  "dia": "2027-01-01",
+  "interes": "?"
+ },
+ {
+  "titulo": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
+  "url": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena",
+  "fecha": "2026-12-31T13:30:49+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "publico",
+  "dia": "2027-01-01",
+  "interes": "?"
+ },
+ {
+  "titulo": "Quoting Ben Collins",
+  "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+  "fecha": "2027-01-01T01:39:12+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2027-01-01",
+  "interes": "?"
+ },
+ {
+  "titulo": "unkernel",
+  "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+  "fecha": "2026-12-31T23:47:39+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2027-01-01",
+  "interes": "?"
+ },
+ {
+  "titulo": "Grok 5 and River-1-Base",
+  "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+  "fecha": "2026-12-31T23:33:36+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "modelos",
+  "dia": "2027-01-01",
+  "interes": "?"
+ },
+ {
+  "titulo": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "fecha": "2026-12-30T00:00:00+00:00",
+  "fuente": "Hugging Face — Blog",
+  "fuente_id": "hugging-face-blog",
+  "idioma": "en",
+  "cat": "agentes",
+  "dia": "2027-01-01",
+  "interes": "?"
+ },
+ {
+  "titulo": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+  "url": "https://latent.space/p/ainews-grok-5/",
+  "fecha": "2027-01-01T02:03:22+00:00",
+  "fuente": "Latent Space",
+  "fuente_id": "latent-space",
+  "idioma": "en",
+  "cat": "modelos",
+  "dia": "2027-01-01",
+  "interes": "?"
+ },
+ {
+  "titulo": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+  "url": "https://latent.space/p/2026-recap/",
+  "fecha": "2026-12-31T21:37:40+00:00",
+  "fuente": "Latent Space",
+  "fuente_id": "latent-space",
+  "idioma": "en",
+  "cat": "desarrollo",
+  "dia": "2027-01-01",
+  "interes": "?"
+ },
+ {
+  "titulo": "la programación ya no es para humanos...",
+  "url": "https://www.youtube.com/watch?v=wnO_W9JUZKQ",
+  "fecha": "2026-12-31T17:00:19+00:00",
+  "fuente": "Alpaca Tech",
+  "fuente_id": "alpaca-tech",
+  "idioma": "es",
+  "cat": "desarrollo",
+  "dia": "2027-01-01",
+  "interes": "?"
+ },
+ {
+  "titulo": "La clave de cientos de supermercados era la fecha del día",
+  "url": "https://www.youtube.com/shorts/ok4ViIvjv2c",
+  "fecha": "2026-12-31T17:10:57+00:00",
+  "fuente": "Benjamín Cordero",
+  "fuente_id": "benjam-n-cordero",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2027-01-01",
+  "interes": "?"
+ },
+ {
+  "titulo": "Si usas IA, TIENES que ver esto antes del 2027",
+  "url": "https://www.youtube.com/watch?v=7H7hWdNkAWs",
+  "fecha": "2026-12-31T15:25:31+00:00",
+  "fuente": "Benjamín Cordero",
+  "fuente_id": "benjam-n-cordero",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2027-01-01",
+  "interes": "?"
+ },
+ {
+  "titulo": "Resumen IA de la mañana – 31 de diciembre de 2026",
+  "url": "https://rss.com/podcasts/resumen-ia-de-la-manana/3490542",
+  "fecha": "2026-12-31T14:02:31+00:00",
+  "fuente": "Resumen IA de la mañana",
+  "fuente_id": "resumen-ia-de-la-ma-ana",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2027-01-01",
+  "interes": "?"
+ },
+ {
   "titulo": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
   "url": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
   "fecha": "2026-12-31T08:29:00+00:00",
