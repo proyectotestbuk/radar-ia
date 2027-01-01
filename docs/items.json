@@ -6,9 +6,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "claude",
+  "cat": "negocio",
   "dia": "2026-12-31",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "polémica corporativa sin efecto práctico"
  },
  {
   "titulo": "Ya es oficial: la NSA desvela qué cifrados de internet \"son los más vulnerables y deben mitigarse de inmediato",
@@ -19,7 +20,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-31",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular alarmista sin detalle accionable"
  },
  {
   "titulo": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
@@ -28,9 +30,10 @@
   "fuente": "Xataka — IA",
   "fuente_id": "xataka-ia",
   "idioma": "es",
-  "cat": "datos",
+  "cat": "negocio",
   "dia": "2026-12-31",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "infraestructura y sede, sin efecto técnico"
  },
  {
   "titulo": "Quoting Helen Toner",
@@ -41,7 +44,8 @@
   "idioma": "en",
   "cat": "otros",
   "dia": "2026-12-31",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular sin contenido"
  },
  {
   "titulo": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
@@ -50,9 +54,10 @@
   "fuente": "Latent Space",
   "fuente_id": "latent-space",
   "idioma": "en",
-  "cat": "multimedia",
+  "cat": "modelos",
   "dia": "2026-12-31",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "lanzamiento cerrado, contexto de modelos multimedia"
  },
  {
   "titulo": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
@@ -63,7 +68,8 @@
   "idioma": "en",
   "cat": "agentes",
   "dia": "2026-12-31",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "aplicación sanitaria genérica sin detalle"
  },
  {
   "titulo": "Preserving Japanese woodworking with Claude",
@@ -74,7 +80,8 @@
   "idioma": "en",
   "cat": "claude",
   "dia": "2026-12-31",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "vídeo de caso de uso sin herramienta nueva"
  },
  {
   "titulo": "🚨 ¡Han hackeado a Google! Y se han llevado código de dos de sus modelos de IA: Gemini 4 Hydrogen y",
@@ -83,9 +90,10 @@
   "fuente": "midudev",
   "fuente_id": "midudev",
   "idioma": "es",
-  "cat": "modelos",
+  "cat": "otros",
   "dia": "2026-12-31",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "titular alarmista y sin verificar"
  },
  {
   "titulo": "Lo que escondía Claude es peor de lo que crees",
@@ -96,7 +104,8 @@
   "idioma": "es",
   "cat": "claude",
   "dia": "2026-12-31",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "clickbait sin información concreta"
  },
  {
   "titulo": "Resumen IA de la mañana – 30 de diciembre de 2026",
@@ -107,7 +116,8 @@
   "idioma": "es",
   "cat": "otros",
   "dia": "2026-12-31",
-  "interes": "?"
+  "interes": "nada",
+  "motivo": "resumen genérico sin contenido concreto"
  },
  {
   "titulo": "Adiós Docker, adiós Dockge, adiós Headscale: así he cambiado mis servidores en 2026",
@@ -116,9 +126,10 @@
   "fuente": "atareao con Linux",
   "fuente_id": "atareao-con-linux",
   "idioma": "es",
-  "cat": "otros",
+  "cat": "desarrollo",
   "dia": "2026-12-31",
-  "interes": "?"
+  "interes": "medio",
+  "motivo": "cambios de stack de servidores autohospedados"
  },
  {
   "titulo": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\"",
