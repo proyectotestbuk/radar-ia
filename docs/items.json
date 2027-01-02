@@ -1,5 +1,60 @@
 [
  {
+  "titulo": "Anthropic lleva más de dos años enviando el título de tus chats con Claude y hasta la ubicación del móvil a una empresa antifraude",
+  "url": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude",
+  "fecha": "2027-01-02T08:26:00+00:00",
+  "fuente": "Xataka — IA",
+  "fuente_id": "xataka-ia",
+  "idioma": "es",
+  "cat": "claude",
+  "dia": "2027-01-02",
+  "interes": "?"
+ },
+ {
+  "titulo": "No more trivial problems",
+  "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+  "fecha": "2027-01-02T09:01:52+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2027-01-02",
+  "interes": "?"
+ },
+ {
+  "titulo": "2026 in LLMs: The year of tools in a loop",
+  "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+  "fecha": "2027-01-01T23:58:18+00:00",
+  "fuente": "Simon Willison",
+  "fuente_id": "simon-willison",
+  "idioma": "en",
+  "cat": "otros",
+  "dia": "2027-01-02",
+  "interes": "?"
+ },
+ {
+  "titulo": "Resumen IA de la mañana – 1 de enero de 2027",
+  "url": "https://rss.com/podcasts/resumen-ia-de-la-manana/3493126",
+  "fecha": "2027-01-01T14:12:35+00:00",
+  "fuente": "Resumen IA de la mañana",
+  "fuente_id": "resumen-ia-de-la-ma-ana",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2027-01-02",
+  "interes": "?"
+ },
+ {
+  "titulo": "IA al día · Le roban la inteligencia artificial a Google en Navidad",
+  "url": "https://manugijon.com/podcast/le-roban-la-inteligencia-artificial-a-google-en-navidad/",
+  "fecha": "2027-01-01T18:41:03+00:00",
+  "fuente": "IA al día (pódcast)",
+  "fuente_id": "ia-al-d-a-p-dcast",
+  "idioma": "es",
+  "cat": "otros",
+  "dia": "2027-01-02",
+  "interes": "?"
+ },
+ {
   "titulo": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
   "url": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
   "fecha": "2027-01-01T11:00:48+00:00",
